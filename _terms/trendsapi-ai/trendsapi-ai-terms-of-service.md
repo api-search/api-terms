@@ -1,0 +1,90 @@
+---
+api_specs:
+- filename: trendsapi-ai-trends-api-openapi.yml
+  format: yaml
+  label: trendsapi-ai Trends API
+  slug: trendsapi-ai-trends-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/trendsapi-ai/openapi/trendsapi-ai-trends-api-openapi.yml
+claim_count: 14
+description: ''
+doc:
+  attribution:
+    required: false
+    text: we ask (but do not require, except where otherwise stated) that you attribute it as
+  caching:
+    max_duration: null
+    stance: conditional
+    text: You must also delete any stored or cached copies of it, except copies you are required to keep by law or a written compliance policy.
+  change_notice:
+    period: null
+    text: for material changes, take reasonable steps to notify you (for example, by email, in-app banner, or changelog).
+  effective_date: 'Effective: 27 August 2026'
+  governing_law:
+    jurisdiction: not stated
+    text: These Terms and any dispute arising out of or in connection with them are governed by applicable law
+  liability_cap:
+    text: is limited to the greater of (a) the fees actually paid by you to trends api for the service in the twelve (12) months immediately preceding the event giving rise to the claim, or (b) one hundred us dollars (usd 100).
+  permitted_use:
+  - summary: Limited licence to use Service and Output
+    text: we grant you a limited, non-exclusive, non-transferable, non-sublicensable, revocable licence to access and use the Service, and to use Output, for your own lawful purposes.
+  - summary: Use through AI assistant or MCP client
+    text: That includes your own research, reports, presentations, internal tools, and use through an AI assistant or MCP client that you control.
+  - summary: Include Output in own work
+    text: You may include insights, scores, and excerpts from Output in work you create (for example a report, dashboard, or product feature).
+  prohibited_use:
+  - summary: Training ML/LLM models or search indexes
+    text: use Output to build, train, fine-tune, or improve any machine-learning model, large language model, search index, or competing trend or analytics product without our prior written consent
+  - summary: Reselling or redistributing Output
+    text: resell, sublicense, lease, white-label, republish, or redistribute the Output or the Service, in whole or in substantial part, as a standalone product
+  - summary: Scraping outside the API
+    text: scrape, harvest, or otherwise extract data from the Service through automated means other than the API within its documented quotas
+  - summary: Sharing API keys or wrapping the API
+    text: give your customers, clients, or end users a key, token, or other credential that lets them call our Service directly.
+  rate_or_usage_limits_referenced:
+    text: null
+  redistribution:
+    stance: conditional
+    text: 'You may not: (a) resell, sublicense, or redistribute Output or the Service as a standalone data feed, API, or competing analytics product'
+  termination_notice:
+    period: null
+    text: We may suspend or terminate your Account, access, and any API keys at any time, with or without cause, with or without notice, and without liability.
+layer: terms_of_service
+layer_version: 0.1.0
+layout: terms
+method: harvested
+model: claude-haiku-5-5
+name: trendsapi-ai
+provenance_date: '2026-11-10'
+provider_name: trendsapi-ai
+provider_slug: trendsapi-ai
+slug: trendsapi-ai-terms-of-service
+source_date: '2026-11-10'
+source_filename: trendsapi-ai-terms-of-service.yml
+source_heading: Terms of Service
+source_page: https://trendsapi.ai/terms
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nterms_of_service: 0.1.0\nprovider: trendsapi-ai\naid: trendsapi-ai\nurl: https://trendsapi.ai/terms\nsource_date: '2026-11-10'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-10'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\neffective_date: 'Effective: 27 August 2026'\npermitted_use:\n- summary: Limited licence to use Service and Output\n  text: we grant you a limited, non-exclusive, non-transferable, non-sublicensable, revocable licence to access\n    and use the Service, and to use Output, for your own lawful purposes.\n- summary: Use through AI assistant or MCP client\n  text: That includes your own research, reports, presentations, internal tools, and use through an AI assistant\n    or MCP client that you control.\n- summary: Include\
+  \ Output in own work\n  text: You may include insights, scores, and excerpts from Output in work you create (for example a report, dashboard,\n    or product feature).\nprohibited_use:\n- summary: Training ML/LLM models or search indexes\n  text: use Output to build, train, fine-tune, or improve any machine-learning model, large language model, search\n    index, or competing trend or analytics product without our prior written consent\n- summary: Reselling or redistributing Output\n  text: resell, sublicense, lease, white-label, republish, or redistribute the Output or the Service, in whole or\n    in substantial part, as a standalone product\n- summary: Scraping outside the API\n  text: scrape, harvest, or otherwise extract data from the Service through automated means other than the API within\n    its documented quotas\n- summary: Sharing API keys or wrapping the API\n  text: give your customers, clients, or end users a key, token, or other credential that lets them call our Service\n\
+  \    directly.\ncaching:\n  stance: conditional\n  max_duration: null\n  text: You must also delete any stored or cached copies of it, except copies you are required to keep by law or\n    a written compliance policy.\nredistribution:\n  stance: conditional\n  text: 'You may not: (a) resell, sublicense, or redistribute Output or the Service as a standalone data feed, API,\n    or competing analytics product'\nattribution:\n  required: false\n  text: we ask (but do not require, except where otherwise stated) that you attribute it as\ngoverning_law:\n  jurisdiction: not stated\n  text: These Terms and any dispute arising out of or in connection with them are governed by applicable law\nliability_cap:\n  text: is limited to the greater of (a) the fees actually paid by you to trends api for the service in the twelve\n    (12) months immediately preceding the event giving rise to the claim, or (b) one hundred us dollars (usd 100).\ntermination_notice:\n  period: null\n  text: We may suspend\
+  \ or terminate your Account, access, and any API keys at any time, with or without cause, with\n    or without notice, and without liability.\nchange_notice:\n  period: null\n  text: for material changes, take reasonable steps to notify you (for example, by email, in-app banner, or changelog).\nrate_or_usage_limits_referenced:\n  text: null\n"
+source_yaml_url: https://artifacts.apis.io/trendsapi-ai/terms/trendsapi-ai-terms-of-service.yml
+stated_fields:
+- permitted_use
+- prohibited_use
+- caching
+- redistribution
+- attribution
+- governing_law
+- liability_cap
+- termination_notice
+- change_notice
+summary_line: 14 quoted statements, read from trendsapi-ai's own page on 2026-11-10.
+synthetic: false
+tags:
+- Company
+- Data
+- Trends
+- Analytics
+- Marketing
+---

@@ -1,0 +1,82 @@
+---
+claim_count: 9
+description: ''
+doc:
+  attribution:
+    required: null
+    text: null
+  caching:
+    max_duration: null
+    stance: unstated
+    text: null
+  change_notice:
+    period: 10 days
+    text: Such change will be effective 10 days following posting of the revised Terms on the Site
+  effective_date: 'Last updated: January 20, 2022'
+  governing_law:
+    jurisdiction: State of Israel
+    text: These Terms and the relationship between you and Legit Security shall be governed by and construed in accordance with the laws of the State of Israel
+  liability_cap:
+    text: IN NO EVENT SHALL THE AGGREGATE LIABILITY OF LEGIT SECURITY FOR ANY DAMAGES ARISING UNDER THESE TERMS OR OUT OF YOUR USE OF, OR INABILITY TO USE, THE SITE EXCEED THE TOTAL AMOUNT OF FEES, IF ANY, PAID BY YOU TO LEGIT SECURITY FOR USING THE SITE DURING THE 3 MONTHS PRIOR TO BRINGING THE CLAIM.
+  permitted_use:
+  - summary: Visit and use the Site for information
+    text: we hereby grant you permission to visit and use the Site provided that you comply with these Terms and applicable law.
+  - summary: Personal information use of Content
+    text: Content on the Site is provided to you for your information and personal use only
+  prohibited_use:
+  - summary: No automated systems
+    text: use or launch any automated system (including without limitation, “robots” and “spiders”) to access the Site
+  - summary: No copying or redistribution of Content
+    text: use, modify, create derivative works of, transfer (by sale, resale, license, sublicense, download or otherwise), reproduce, distribute, display or disclose Content (defined below), except as expressly authorized herein
+  - summary: No circumventing security features
+    text: circumvent, disable or otherwise interfere with security-related features of the Site
+  rate_or_usage_limits_referenced:
+    text: null
+  redistribution:
+    stance: unstated
+    text: null
+  termination_notice:
+    period: null
+    text: Legit Security, in its sole discretion, has the right to terminate these Terms and/or your access to the Site, or any part thereof, immediately at any time and with or without cause
+layer: terms_of_service
+layer_version: 0.1.0
+layout: terms
+method: harvested
+model: claude-haiku-5-5
+name: Legit Security
+provenance_date: '2026-11-09'
+provider_name: Legit Security
+provider_slug: legit-security
+slug: legit-security-terms-of-service
+source_date: '2026-11-09'
+source_filename: legit-security-terms-of-service.yml
+source_heading: Terms of Service
+source_page: https://www.legitsecurity.com/terms-of-use
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nterms_of_service: 0.1.0\nprovider: Legit Security\naid: legit-security\nurl: https://www.legitsecurity.com/terms-of-use\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\neffective_date: 'Last updated: January 20, 2022'\npermitted_use:\n- summary: Visit and use the Site for information\n  text: we hereby grant you permission to visit and use the Site provided that you comply with these Terms and applicable\n    law.\n- summary: Personal information use of Content\n  text: Content on the Site is provided to you for your information and personal use only\nprohibited_use:\n- summary: No automated systems\n  text: use or launch any automated system (including without\
+  \ limitation, “robots” and “spiders”) to access the\n    Site\n- summary: No copying or redistribution of Content\n  text: use, modify, create derivative works of, transfer (by sale, resale, license, sublicense, download or otherwise),\n    reproduce, distribute, display or disclose Content (defined below), except as expressly authorized herein\n- summary: No circumventing security features\n  text: circumvent, disable or otherwise interfere with security-related features of the Site\ncaching:\n  stance: unstated\n  max_duration: null\n  text: null\nredistribution:\n  stance: unstated\n  text: null\nattribution:\n  required: null\n  text: null\ngoverning_law:\n  jurisdiction: State of Israel\n  text: These Terms and the relationship between you and Legit Security shall be governed by and construed in accordance\n    with the laws of the State of Israel\nliability_cap:\n  text: IN NO EVENT SHALL THE AGGREGATE LIABILITY OF LEGIT SECURITY FOR ANY DAMAGES ARISING UNDER THESE TERMS OR\n   \
+  \ OUT OF YOUR USE OF, OR INABILITY TO USE, THE SITE EXCEED THE TOTAL AMOUNT OF FEES, IF ANY, PAID BY YOU TO LEGIT\n    SECURITY FOR USING THE SITE DURING THE 3 MONTHS PRIOR TO BRINGING THE CLAIM.\ntermination_notice:\n  period: null\n  text: Legit Security, in its sole discretion, has the right to terminate these Terms and/or your access to the\n    Site, or any part thereof, immediately at any time and with or without cause\nchange_notice:\n  period: 10 days\n  text: Such change will be effective 10 days following posting of the revised Terms on the Site\nrate_or_usage_limits_referenced:\n  text: null\n"
+source_yaml_url: https://artifacts.apis.io/legit-security/terms/legit-security-terms-of-service.yml
+stated_fields:
+- permitted_use
+- prohibited_use
+- governing_law
+- liability_cap
+- termination_notice
+- change_notice
+summary_line: 9 quoted statements, read from Legit Security's own page on 2026-11-09.
+synthetic: false
+tags:
+- Company
+- Cybersecurity
+- Application Security
+- ASPM
+- DevSecOps
+- Software Supply Chain Security
+- Secrets Detection
+- SAST
+- Software Composition Analysis
+- Compliance
+- AI Security
+- MCP
+---

@@ -1,0 +1,81 @@
+---
+api_specs:
+- filename: google-cloud-deploy-projects-api-openapi.yml
+  format: yaml
+  label: Google Cloud Deploy Cloud Deploy Projects API
+  slug: google-cloud-deploy-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-deploy/openapi/google-cloud-deploy-projects-api-openapi.yml
+claim_count: 8
+description: ''
+doc:
+  attribution:
+    required: null
+    text: null
+  caching:
+    max_duration: null
+    stance: unstated
+    text: null
+  change_notice:
+    period: 30 days
+    text: material updates to this Agreement will become effective 30 days after they are posted.
+  governing_law:
+    jurisdiction: null
+    text: null
+  liability_cap:
+    text: null
+  permitted_use:
+  - summary: Use of Services and integration into Customer Applications
+    text: Customer may use the Services, and integrate the GCP Services and Looker (original) Services into any Customer Application that has material value independent of the Services, in accordance with this Agreement.
+  prohibited_use:
+  - summary: Restrictions on use of Services
+    text: Customer will not, and will not allow End Users to, (a) copy, modify, or create a derivative work of the Services
+  - summary: Resale and distribution prohibited
+    text: (c) sell, resell, sublicense, transfer, or distribute any or all of the Services
+  - summary: High risk and AUP violations
+    text: access or use the Services or any AI Agent (i) for High Risk Activities; (ii) in violation of the AUP
+  rate_or_usage_limits_referenced:
+    text: Google may change the Fees at any time unless otherwise expressly agreed in an addendum or Order Form.
+  redistribution:
+    stance: prohibited
+    text: (c) sell, resell, sublicense, transfer, or distribute any or all of the Services
+  termination_notice:
+    period: null
+    text: Customer may also terminate this Agreement for convenience under Section 8.5 (Termination for Convenience).
+layer: terms_of_service
+layer_version: 0.1.0
+layout: terms
+method: harvested
+model: claude-haiku-5-5
+name: Google Cloud Deploy
+provenance_date: '2026-11-09'
+provider_name: Google Cloud Deploy
+provider_slug: google-cloud-deploy
+slug: google-cloud-deploy-terms-of-service
+source_date: '2026-11-09'
+source_filename: google-cloud-deploy-terms-of-service.yml
+source_heading: Terms of Service
+source_page: https://cloud.google.com/terms
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nterms_of_service: 0.1.0\nprovider: Google Cloud Deploy\naid: google-cloud-deploy\nurl: https://cloud.google.com/terms\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\n  truncated: true\neffective_date: null\npermitted_use:\n- summary: Use of Services and integration into Customer Applications\n  text: Customer may use the Services, and integrate the GCP Services and Looker (original) Services into any Customer\n    Application that has material value independent of the Services, in accordance with this Agreement.\nprohibited_use:\n- summary: Restrictions on use of Services\n  text: Customer will not, and will not allow End Users to, (a) copy, modify, or create\
+  \ a derivative work of the\n    Services\n- summary: Resale and distribution prohibited\n  text: (c) sell, resell, sublicense, transfer, or distribute any or all of the Services\n- summary: High risk and AUP violations\n  text: access or use the Services or any AI Agent (i) for High Risk Activities; (ii) in violation of the AUP\ncaching:\n  stance: unstated\n  max_duration: null\n  text: null\nredistribution:\n  stance: prohibited\n  text: (c) sell, resell, sublicense, transfer, or distribute any or all of the Services\nattribution:\n  required: null\n  text: null\ngoverning_law:\n  jurisdiction: null\n  text: null\nliability_cap:\n  text: null\ntermination_notice:\n  period: null\n  text: Customer may also terminate this Agreement for convenience under Section 8.5 (Termination for Convenience).\nchange_notice:\n  period: 30 days\n  text: material updates to this Agreement will become effective 30 days after they are posted.\nrate_or_usage_limits_referenced:\n  text: Google may change\
+  \ the Fees at any time unless otherwise expressly agreed in an addendum or Order Form.\n"
+source_yaml_url: https://artifacts.apis.io/google-cloud-deploy/terms/google-cloud-deploy-terms-of-service.yml
+stated_fields:
+- permitted_use
+- prohibited_use
+- redistribution
+- termination_notice
+- change_notice
+- rate_or_usage_limits_referenced
+summary_line: 8 quoted statements, read from Google Cloud Deploy's own page on 2026-11-09.
+synthetic: false
+tags:
+- Continuous Delivery
+- Deployment
+- DevOps
+- Kubernetes
+- Pipelines
+- Release Management
+- CI/CD
+---

@@ -1,0 +1,459 @@
+---
+api_specs:
+- filename: flowable-access-tokens-api-openapi.yml
+  format: yaml
+  label: Flowable Access Tokens API
+  slug: flowable-access-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-access-tokens-api-openapi.yml
+- filename: flowable-accounts-api-openapi.yml
+  format: yaml
+  label: Flowable Accounts API
+  slug: flowable-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-accounts-api-openapi.yml
+- filename: flowable-acquire-and-execute-api-openapi.yml
+  format: yaml
+  label: Flowable Acquire and Execute API
+  slug: flowable-acquire-and-execute-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-acquire-and-execute-api-openapi.yml
+- filename: flowable-batch-parts-api-openapi.yml
+  format: yaml
+  label: Flowable Batch parts API
+  slug: flowable-batch-parts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-batch-parts-api-openapi.yml
+- filename: flowable-batches-api-openapi.yml
+  format: yaml
+  label: Flowable Batches API
+  slug: flowable-batches-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-batches-api-openapi.yml
+- filename: flowable-case-definitions-api-openapi.yml
+  format: yaml
+  label: Flowable Case Definitions API
+  slug: flowable-case-definitions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-case-definitions-api-openapi.yml
+- filename: flowable-case-instance-identity-links-api-openapi.yml
+  format: yaml
+  label: Flowable Case Instance Identity Links API
+  slug: flowable-case-instance-identity-links-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-case-instance-identity-links-api-openapi.yml
+- filename: flowable-case-instance-variables-api-openapi.yml
+  format: yaml
+  label: Flowable Case Instance Variables API
+  slug: flowable-case-instance-variables-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-case-instance-variables-api-openapi.yml
+- filename: flowable-case-instances-api-openapi.yml
+  format: yaml
+  label: Flowable Case Instances API
+  slug: flowable-case-instances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-case-instances-api-openapi.yml
+- filename: flowable-cmmn-engine-api-openapi.yml
+  format: yaml
+  label: Flowable Cmmn Engine API
+  slug: flowable-cmmn-engine-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-cmmn-engine-api-openapi.yml
+- filename: flowable-contact-filters-api-openapi.yml
+  format: yaml
+  label: Flowable Contact Filters API
+  slug: flowable-contact-filters-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-contact-filters-api-openapi.yml
+- filename: flowable-content-item-api-openapi.yml
+  format: yaml
+  label: Flowable Content item API
+  slug: flowable-content-item-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-content-item-api-openapi.yml
+- filename: flowable-content-item-metadata-api-openapi.yml
+  format: yaml
+  label: Flowable Content item metadata API
+  slug: flowable-content-item-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-content-item-metadata-api-openapi.yml
+- filename: flowable-current-user-api-openapi.yml
+  format: yaml
+  label: Flowable Current User API
+  slug: flowable-current-user-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-current-user-api-openapi.yml
+- filename: flowable-database-tables-api-openapi.yml
+  format: yaml
+  label: Flowable Database tables API
+  slug: flowable-database-tables-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-database-tables-api-openapi.yml
+- filename: flowable-decision-tables-api-openapi.yml
+  format: yaml
+  label: Flowable Decision Tables API
+  slug: flowable-decision-tables-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-decision-tables-api-openapi.yml
+- filename: flowable-decisions-api-openapi.yml
+  format: yaml
+  label: Flowable Decisions API
+  slug: flowable-decisions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-decisions-api-openapi.yml
+- filename: flowable-deployment-api-openapi.yml
+  format: yaml
+  label: Flowable Deployment API
+  slug: flowable-deployment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-deployment-api-openapi.yml
+- filename: flowable-dmn-decision-service-api-openapi.yml
+  format: yaml
+  label: Flowable DMN Decision Service API
+  slug: flowable-dmn-decision-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-dmn-decision-service-api-openapi.yml
+- filename: flowable-dmn-rule-service-api-openapi.yml
+  format: yaml
+  label: Flowable DMN Rule Service API
+  slug: flowable-dmn-rule-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-dmn-rule-service-api-openapi.yml
+- filename: flowable-document-definitions-api-openapi.yml
+  format: yaml
+  label: Flowable Document Definitions API
+  slug: flowable-document-definitions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-document-definitions-api-openapi.yml
+- filename: flowable-engine-api-openapi.yml
+  format: yaml
+  label: Flowable Engine API
+  slug: flowable-engine-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-engine-api-openapi.yml
+- filename: flowable-engineproperties-api-openapi.yml
+  format: yaml
+  label: Flowable EngineProperties API
+  slug: flowable-engineproperties-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-engineproperties-api-openapi.yml
+- filename: flowable-event-subscriptions-api-openapi.yml
+  format: yaml
+  label: Flowable Event subscriptions API
+  slug: flowable-event-subscriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-event-subscriptions-api-openapi.yml
+- filename: flowable-executions-api-openapi.yml
+  format: yaml
+  label: Flowable Executions API
+  slug: flowable-executions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-executions-api-openapi.yml
+- filename: flowable-form-definitions-api-openapi.yml
+  format: yaml
+  label: Flowable Form Definitions API
+  slug: flowable-form-definitions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-form-definitions-api-openapi.yml
+- filename: flowable-form-deployments-api-openapi.yml
+  format: yaml
+  label: Flowable Form Deployments API
+  slug: flowable-form-deployments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-form-deployments-api-openapi.yml
+- filename: flowable-form-instance-models-api-openapi.yml
+  format: yaml
+  label: Flowable Form Instance Models API
+  slug: flowable-form-instance-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-form-instance-models-api-openapi.yml
+- filename: flowable-form-instances-api-openapi.yml
+  format: yaml
+  label: Flowable Form Instances API
+  slug: flowable-form-instances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-form-instances-api-openapi.yml
+- filename: flowable-form-models-api-openapi.yml
+  format: yaml
+  label: Flowable Form Models API
+  slug: flowable-form-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-form-models-api-openapi.yml
+- filename: flowable-forms-api-openapi.yml
+  format: yaml
+  label: Flowable Forms API
+  slug: flowable-forms-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-forms-api-openapi.yml
+- filename: flowable-groups-api-openapi.yml
+  format: yaml
+  label: Flowable Groups API
+  slug: flowable-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-groups-api-openapi.yml
+- filename: flowable-historic-decision-executions-api-openapi.yml
+  format: yaml
+  label: Flowable Historic Decision Executions API
+  slug: flowable-historic-decision-executions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-historic-decision-executions-api-openapi.yml
+- filename: flowable-history-api-openapi.yml
+  format: yaml
+  label: Flowable History API
+  slug: flowable-history-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-history-api-openapi.yml
+- filename: flowable-history-case-api-openapi.yml
+  format: yaml
+  label: Flowable History Case API
+  slug: flowable-history-case-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-history-case-api-openapi.yml
+- filename: flowable-history-milestone-api-openapi.yml
+  format: yaml
+  label: Flowable History Milestone API
+  slug: flowable-history-milestone-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-history-milestone-api-openapi.yml
+- filename: flowable-history-planitem-api-openapi.yml
+  format: yaml
+  label: Flowable History PlanItem API
+  slug: flowable-history-planitem-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-history-planitem-api-openapi.yml
+- filename: flowable-history-process-api-openapi.yml
+  format: yaml
+  label: Flowable History Process API
+  slug: flowable-history-process-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-history-process-api-openapi.yml
+- filename: flowable-history-task-api-openapi.yml
+  format: yaml
+  label: Flowable History Task API
+  slug: flowable-history-task-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-history-task-api-openapi.yml
+- filename: flowable-info-and-query-api-openapi.yml
+  format: yaml
+  label: Flowable Info and Query API
+  slug: flowable-info-and-query-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-info-and-query-api-openapi.yml
+- filename: flowable-jobs-api-openapi.yml
+  format: yaml
+  label: Flowable Jobs API
+  slug: flowable-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-jobs-api-openapi.yml
+- filename: flowable-manage-history-case-instances-api-openapi.yml
+  format: yaml
+  label: Flowable Manage History Case Instances API
+  slug: flowable-manage-history-case-instances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-manage-history-case-instances-api-openapi.yml
+- filename: flowable-manage-history-process-instances-api-openapi.yml
+  format: yaml
+  label: Flowable Manage History Process Instances API
+  slug: flowable-manage-history-process-instances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-manage-history-process-instances-api-openapi.yml
+- filename: flowable-models-api-openapi.yml
+  format: yaml
+  label: Flowable Models API
+  slug: flowable-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-models-api-openapi.yml
+- filename: flowable-plan-item-instance-variables-api-openapi.yml
+  format: yaml
+  label: Flowable Plan Item Instance Variables API
+  slug: flowable-plan-item-instance-variables-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-plan-item-instance-variables-api-openapi.yml
+- filename: flowable-plan-item-instances-api-openapi.yml
+  format: yaml
+  label: Flowable Plan Item Instances API
+  slug: flowable-plan-item-instances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-plan-item-instances-api-openapi.yml
+- filename: flowable-privileges-api-openapi.yml
+  format: yaml
+  label: Flowable Privileges API
+  slug: flowable-privileges-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-privileges-api-openapi.yml
+- filename: flowable-process-definitions-api-openapi.yml
+  format: yaml
+  label: Flowable Process Definitions API
+  slug: flowable-process-definitions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-process-definitions-api-openapi.yml
+- filename: flowable-process-instance-identity-links-api-openapi.yml
+  format: yaml
+  label: Flowable Process Instance Identity Links API
+  slug: flowable-process-instance-identity-links-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-process-instance-identity-links-api-openapi.yml
+- filename: flowable-process-instance-variables-api-openapi.yml
+  format: yaml
+  label: Flowable Process Instance Variables API
+  slug: flowable-process-instance-variables-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-process-instance-variables-api-openapi.yml
+- filename: flowable-process-instances-api-openapi.yml
+  format: yaml
+  label: Flowable Process Instances API
+  slug: flowable-process-instances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-process-instances-api-openapi.yml
+- filename: flowable-query-api-openapi.yml
+  format: yaml
+  label: Flowable Query API
+  slug: flowable-query-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-query-api-openapi.yml
+- filename: flowable-rendition-item-api-openapi.yml
+  format: yaml
+  label: Flowable Rendition item API
+  slug: flowable-rendition-item-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-rendition-item-api-openapi.yml
+- filename: flowable-runtime-api-openapi.yml
+  format: yaml
+  label: Flowable Runtime API
+  slug: flowable-runtime-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-runtime-api-openapi.yml
+- filename: flowable-task-attachments-api-openapi.yml
+  format: yaml
+  label: Flowable Task Attachments API
+  slug: flowable-task-attachments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-task-attachments-api-openapi.yml
+- filename: flowable-task-comments-api-openapi.yml
+  format: yaml
+  label: Flowable Task Comments API
+  slug: flowable-task-comments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-task-comments-api-openapi.yml
+- filename: flowable-task-identity-links-api-openapi.yml
+  format: yaml
+  label: Flowable Task Identity Links API
+  slug: flowable-task-identity-links-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-task-identity-links-api-openapi.yml
+- filename: flowable-task-variables-api-openapi.yml
+  format: yaml
+  label: Flowable Task Variables API
+  slug: flowable-task-variables-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-task-variables-api-openapi.yml
+- filename: flowable-tasks-api-openapi.yml
+  format: yaml
+  label: Flowable Tasks API
+  slug: flowable-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-tasks-api-openapi.yml
+- filename: flowable-tenants-api-openapi.yml
+  format: yaml
+  label: Flowable Tenants API
+  slug: flowable-tenants-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-tenants-api-openapi.yml
+- filename: flowable-unacquire-api-openapi.yml
+  format: yaml
+  label: Flowable Unacquire API
+  slug: flowable-unacquire-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-unacquire-api-openapi.yml
+- filename: flowable-user-admin-api-openapi.yml
+  format: yaml
+  label: Flowable User Admin API
+  slug: flowable-user-admin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-user-admin-api-openapi.yml
+- filename: flowable-user-definitions-api-openapi.yml
+  format: yaml
+  label: Flowable User Definitions API
+  slug: flowable-user-definitions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-user-definitions-api-openapi.yml
+- filename: flowable-users-api-openapi.yml
+  format: yaml
+  label: Flowable Users API
+  slug: flowable-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flowable/openapi/flowable-users-api-openapi.yml
+claim_count: 7
+description: ''
+doc:
+  attribution:
+    required: true
+    text: You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work
+  caching:
+    max_duration: null
+    stance: unstated
+    text: null
+  change_notice:
+    period: null
+    text: null
+  governing_law:
+    jurisdiction: null
+    text: null
+  liability_cap:
+    text: In no event and under no legal theory, whether in tort (including negligence), contract, or otherwise
+  permitted_use:
+  - summary: Copyright license grant
+    text: each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license
+  - summary: Patent license grant
+    text: each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license
+  prohibited_use:
+  - summary: No trademark use
+    text: This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor
+  rate_or_usage_limits_referenced:
+    text: null
+  redistribution:
+    stance: allowed
+    text: You may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without modifications
+  termination_notice:
+    period: null
+    text: then any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed
+layer: terms_of_service
+layer_version: 0.1.0
+layout: terms
+method: harvested
+model: claude-haiku-5-5
+name: Flowable
+provenance_date: '2026-11-09'
+provider_name: Flowable
+provider_slug: flowable
+slug: flowable-terms-of-service
+source_date: '2026-11-09'
+source_filename: flowable-terms-of-service.yml
+source_heading: Terms of Service
+source_page: https://github.com/flowable/flowable-engine/blob/main/LICENSE
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nterms_of_service: 0.1.0\nprovider: Flowable\naid: flowable\nurl: https://github.com/flowable/flowable-engine/blob/main/LICENSE\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\neffective_date: null\npermitted_use:\n- summary: Copyright license grant\n  text: each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n    copyright license\n- summary: Patent license grant\n  text: each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n    (except as stated in this section) patent license\nprohibited_use:\n- summary: No trademark use\n  text: This License\
+  \ does not grant permission to use the trade names, trademarks, service marks, or product names\n    of the Licensor\ncaching:\n  stance: unstated\n  max_duration: null\n  text: null\nredistribution:\n  stance: allowed\n  text: You may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without\n    modifications\nattribution:\n  required: true\n  text: You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent,\n    trademark, and attribution notices from the Source form of the Work\ngoverning_law:\n  jurisdiction: null\n  text: null\nliability_cap:\n  text: In no event and under no legal theory, whether in tort (including negligence), contract, or otherwise\ntermination_notice:\n  period: null\n  text: then any patent licenses granted to You under this License for that Work shall terminate as of the date\n    such litigation is filed\nchange_notice:\n  period: null\n  text: null\nrate_or_usage_limits_referenced:\n\
+  \  text: null\n"
+source_yaml_url: https://artifacts.apis.io/flowable/terms/flowable-terms-of-service.yml
+stated_fields:
+- permitted_use
+- prohibited_use
+- redistribution
+- attribution
+- liability_cap
+- termination_notice
+summary_line: 7 quoted statements, read from Flowable's own page on 2026-11-09.
+synthetic: false
+tags:
+- Business Process Management
+- Workflows
+- BPMN
+- CMMN
+- DMN
+- Process Automation
+- Case Management
+- Open Source
+- REST API
+---

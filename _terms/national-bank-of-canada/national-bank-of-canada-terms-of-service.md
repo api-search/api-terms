@@ -1,0 +1,75 @@
+---
+claim_count: 7
+description: ''
+doc:
+  attribution:
+    required: null
+    text: null
+  caching:
+    max_duration: null
+    stance: unstated
+    text: null
+  change_notice:
+    period: null
+    text: null
+  effective_date: 'Last updated: July 11, 2025 (short code terms only)'
+  governing_law:
+    jurisdiction: Canada and Québec
+    text: The Website will be governed by, and construed in accordance with, the laws of Canada and the applicable laws of the Province of Québec
+  liability_cap:
+    text: We shall not be held responsible for any damages that may result from or relate to the Site and/or its contents.
+  permitted_use:
+  - summary: Use the site responsibly
+    text: As a user of the Site, you agree to use it responsibly and with discretion.
+  - summary: Personal non-commercial reproduction of site contents
+    text: The information contained on the Website is the property of National Bank of Canada and may not be reproduced, in whole or in part, unless for your personal, non-commercial use.
+  prohibited_use:
+  - summary: Copying mobile banking software
+    text: You may not copy such software in whole or in part, or make it accessible to third parties.
+  - summary: Reproducing site contents commercially without consent
+    text: In all other cases, you must obtain the written consent of National Bank of Canada prior to reproducing any contents of the Site.
+  rate_or_usage_limits_referenced:
+    text: null
+  redistribution:
+    stance: prohibited
+    text: In all other cases, you must obtain the written consent of National Bank of Canada prior to reproducing any contents of the Site.
+  termination_notice:
+    period: null
+    text: null
+layer: terms_of_service
+layer_version: 0.1.0
+layout: terms
+method: harvested
+model: claude-haiku-5-5
+name: National Bank of Canada
+provenance_date: '2026-11-10'
+provider_name: National Bank of Canada
+provider_slug: national-bank-of-canada
+slug: national-bank-of-canada-terms-of-service
+source_date: '2026-11-10'
+source_filename: national-bank-of-canada-terms-of-service.yml
+source_heading: Terms of Service
+source_page: https://www.nbc.ca/terms-of-use.html
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nterms_of_service: 0.1.0\nprovider: National Bank of Canada\naid: national-bank-of-canada\nurl: https://www.nbc.ca/terms-of-use.html\nsource_date: '2026-11-10'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-10'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\neffective_date: 'Last updated: July 11, 2025 (short code terms only)'\npermitted_use:\n- summary: Use the site responsibly\n  text: As a user of the Site, you agree to use it responsibly and with discretion.\n- summary: Personal non-commercial reproduction of site contents\n  text: The information contained on the Website is the property of National Bank of Canada and may not be reproduced,\n    in whole or in part, unless for your personal, non-commercial use.\nprohibited_use:\n-\
+  \ summary: Copying mobile banking software\n  text: You may not copy such software in whole or in part, or make it accessible to third parties.\n- summary: Reproducing site contents commercially without consent\n  text: In all other cases, you must obtain the written consent of National Bank of Canada prior to reproducing\n    any contents of the Site.\ncaching:\n  stance: unstated\n  max_duration: null\n  text: null\nredistribution:\n  stance: prohibited\n  text: In all other cases, you must obtain the written consent of National Bank of Canada prior to reproducing\n    any contents of the Site.\nattribution:\n  required: null\n  text: null\ngoverning_law:\n  jurisdiction: Canada and Québec\n  text: The Website will be governed by, and construed in accordance with, the laws of Canada and the applicable\n    laws of the Province of Québec\nliability_cap:\n  text: We shall not be held responsible for any damages that may result from or relate to the Site and/or its contents.\ntermination_notice:\n\
+  \  period: null\n  text: null\nchange_notice:\n  period: null\n  text: null\nrate_or_usage_limits_referenced:\n  text: null\n"
+source_yaml_url: https://artifacts.apis.io/national-bank-of-canada/terms/national-bank-of-canada-terms-of-service.yml
+stated_fields:
+- permitted_use
+- prohibited_use
+- redistribution
+- governing_law
+- liability_cap
+summary_line: 7 quoted statements, read from National Bank of Canada's own page on 2026-11-10.
+synthetic: false
+tags:
+- Financial Services
+- Banking
+- Canada
+- Big Six
+- Open Banking
+- Consumer-Driven Banking
+- FDX
+- Payments
+---

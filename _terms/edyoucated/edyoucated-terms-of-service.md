@@ -1,0 +1,77 @@
+---
+claim_count: 7
+description: ''
+doc:
+  attribution:
+    required: null
+    text: null
+  caching:
+    max_duration: null
+    stance: unstated
+    text: null
+  change_notice:
+    period: null
+    text: Wir behalten uns Änderungen am genauen Programm, am Layout und am Ablauf unserer Dienstleistungen sowie an der inhaltlichen Schwerpunktsetzung vor.
+  effective_date: 'Stand: Mai 2020'
+  governing_law:
+    jurisdiction: 'Gerichtsstand: Sitz des Anbieters (Unternehmer)'
+    text: Sofern Sie als Unternehmen agieren oder Kaufmann im Sinne des HGB sind, ist unser Sitz Gerichtsstand für alle Streitigkeiten aus diesem Vertrag.
+  liability_cap:
+    text: null
+  permitted_use:
+  - summary: Registered use of services
+    text: Zur Nutzung unserer Leistungen ist Ihre kostenlose Registrierung als Nutzer erforderlich.
+  prohibited_use:
+  - summary: Username restrictions
+    text: Ihr Nutzername darf nicht gegen Rechte Dritter oder gegen die guten Sitten verstoßen und keine Kontaktinformationen (z.B. E-Mail- oder Internetadressen) enthalten.
+  - summary: Multiple registrations
+    text: Jeder Nutzer darf sich nur einmal registrieren lassen.
+  - summary: Untruthful reviews
+    text: Diese Bewertungen dürfen ausschließlich wahrheitsgemäße Angaben enthalten und sich nur auf die Durchführung, den Inhalt sowie die Qualität der Dienstleistung beziehen.
+  rate_or_usage_limits_referenced:
+    text: null
+  redistribution:
+    stance: unstated
+    text: null
+  termination_notice:
+    period: null
+    text: steht Ihnen ab dem Zeitpunkt der Freischaltung unserer Dienstleistungen kein Rücktritts-, Kündigungs- oder Stornierungsrecht zu.
+layer: terms_of_service
+layer_version: 0.1.0
+layout: terms
+method: harvested
+model: claude-haiku-5-5
+name: Edyoucated
+provenance_date: '2026-11-09'
+provider_name: Edyoucated
+provider_slug: edyoucated
+slug: edyoucated-terms-of-service
+source_date: '2026-11-09'
+source_filename: edyoucated-terms-of-service.yml
+source_heading: Terms of Service
+source_page: https://edyoucated.org/rechtliches/agb
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nterms_of_service: 0.1.0\nprovider: Edyoucated\naid: edyoucated\nurl: https://edyoucated.org/rechtliches/agb\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\neffective_date: 'Stand: Mai 2020'\npermitted_use:\n- summary: Registered use of services\n  text: Zur Nutzung unserer Leistungen ist Ihre kostenlose Registrierung als Nutzer erforderlich.\nprohibited_use:\n- summary: Username restrictions\n  text: Ihr Nutzername darf nicht gegen Rechte Dritter oder gegen die guten Sitten verstoßen und keine Kontaktinformationen\n    (z.B. E-Mail- oder Internetadressen) enthalten.\n- summary: Multiple registrations\n  text: Jeder Nutzer darf sich nur einmal registrieren lassen.\n\
+  - summary: Untruthful reviews\n  text: Diese Bewertungen dürfen ausschließlich wahrheitsgemäße Angaben enthalten und sich nur auf die Durchführung,\n    den Inhalt sowie die Qualität der Dienstleistung beziehen.\ncaching:\n  stance: unstated\n  max_duration: null\n  text: null\nredistribution:\n  stance: unstated\n  text: null\nattribution:\n  required: null\n  text: null\ngoverning_law:\n  jurisdiction: 'Gerichtsstand: Sitz des Anbieters (Unternehmer)'\n  text: Sofern Sie als Unternehmen agieren oder Kaufmann im Sinne des HGB sind, ist unser Sitz Gerichtsstand für\n    alle Streitigkeiten aus diesem Vertrag.\nliability_cap:\n  text: null\ntermination_notice:\n  period: null\n  text: steht Ihnen ab dem Zeitpunkt der Freischaltung unserer Dienstleistungen kein Rücktritts-, Kündigungs- oder\n    Stornierungsrecht zu.\nchange_notice:\n  period: null\n  text: Wir behalten uns Änderungen am genauen Programm, am Layout und am Ablauf unserer Dienstleistungen sowie\n    an der inhaltlichen Schwerpunktsetzung\
+  \ vor.\nrate_or_usage_limits_referenced:\n  text: null\n"
+source_yaml_url: https://artifacts.apis.io/edyoucated/terms/edyoucated-terms-of-service.yml
+stated_fields:
+- permitted_use
+- prohibited_use
+- governing_law
+- termination_notice
+- change_notice
+summary_line: 7 quoted statements, read from Edyoucated's own page on 2026-11-09.
+synthetic: false
+tags:
+- Company
+- Education
+- EdTech
+- Learning
+- LMS
+- Skills Management
+- Corporate Training
+- Talent Development
+- Software-as-a-Service
+- Artificial Intelligence
+---

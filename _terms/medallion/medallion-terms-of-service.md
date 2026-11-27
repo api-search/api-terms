@@ -1,0 +1,69 @@
+---
+claim_count: 5
+description: ''
+doc:
+  attribution:
+    required: null
+    text: null
+  caching:
+    max_duration: null
+    stance: unstated
+    text: null
+  change_notice:
+    period: null
+    text: If Medallion chooses to modify its Terms and Conditions, we will post those changes to our Site and any other places we deem necessary and appropriate.
+  governing_law:
+    jurisdiction: California, USA
+    text: This Agreement shall be governed by the laws of the State of California as applied to agreements entered into and to be fully performed within the State, without regard to its conflicts of law provisions.
+  liability_cap:
+    text: null
+  permitted_use:
+  - summary: Use requires agreement to Terms
+    text: To use our Site and Services, you must first agree to the Terms and Conditions.
+  prohibited_use:
+  - summary: Copying or modifying site without permission
+    text: Except as otherwise expressly stated in this agreement, any copying, distributing, transmitting, posting, linking, deep linking, or otherwise modifying of this site, without express permission from Medallion, is strictly prohibited.
+  rate_or_usage_limits_referenced:
+    text: null
+  redistribution:
+    stance: prohibited
+    text: Except as otherwise expressly stated in this agreement, any copying, distributing, transmitting, posting, linking, deep linking, or otherwise modifying of this site, without express permission from Medallion, is strictly prohibited.
+  termination_notice:
+    period: null
+    text: null
+layer: terms_of_service
+layer_version: 0.1.0
+layout: terms
+method: harvested
+model: claude-haiku-5-5
+name: Medallion
+provenance_date: '2026-11-10'
+provider_name: Medallion
+provider_slug: medallion
+slug: medallion-terms-of-service
+source_date: '2026-11-10'
+source_filename: medallion-terms-of-service.yml
+source_heading: Terms of Service
+source_page: https://www.medallion.co/terms
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nterms_of_service: 0.1.0\nprovider: Medallion\naid: medallion\nurl: https://www.medallion.co/terms\nsource_date: '2026-11-10'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-10'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\neffective_date: null\npermitted_use:\n- summary: Use requires agreement to Terms\n  text: To use our Site and Services, you must first agree to the Terms and Conditions.\nprohibited_use:\n- summary: Copying or modifying site without permission\n  text: Except as otherwise expressly stated in this agreement, any copying, distributing, transmitting, posting,\n    linking, deep linking, or otherwise modifying of this site, without express permission from Medallion, is strictly\n    prohibited.\ncaching:\n  stance: unstated\n\
+  \  max_duration: null\n  text: null\nredistribution:\n  stance: prohibited\n  text: Except as otherwise expressly stated in this agreement, any copying, distributing, transmitting, posting,\n    linking, deep linking, or otherwise modifying of this site, without express permission from Medallion, is strictly\n    prohibited.\nattribution:\n  required: null\n  text: null\ngoverning_law:\n  jurisdiction: California, USA\n  text: This Agreement shall be governed by the laws of the State of California as applied to agreements entered\n    into and to be fully performed within the State, without regard to its conflicts of law provisions.\nliability_cap:\n  text: null\ntermination_notice:\n  period: null\n  text: null\nchange_notice:\n  period: null\n  text: If Medallion chooses to modify its Terms and Conditions, we will post those changes to our Site and any\n    other places we deem necessary and appropriate.\nrate_or_usage_limits_referenced:\n  text: null\n"
+source_yaml_url: https://artifacts.apis.io/medallion/terms/medallion-terms-of-service.yml
+stated_fields:
+- permitted_use
+- prohibited_use
+- redistribution
+- governing_law
+- change_notice
+summary_line: 5 quoted statements, read from Medallion's own page on 2026-11-10.
+synthetic: false
+tags:
+- Company
+- Enterprise
+- Healthcare
+- Credentialing
+- Provider Data
+- Licensing
+- Payer Enrollment
+- Compliance
+---

@@ -1,0 +1,74 @@
+---
+claim_count: 7
+description: ''
+doc:
+  attribution:
+    required: null
+    text: null
+  caching:
+    max_duration: null
+    stance: unstated
+    text: null
+  change_notice:
+    period: null
+    text: Updated versions will be posted with a revised "Last Updated" date.
+  effective_date: July 5, 2026
+  governing_law:
+    jurisdiction: Jurisdiction of contracting MyU entity
+    text: These Terms shall be governed by and interpreted in accordance with the laws applicable to the jurisdiction in which the contracting MyU entity operates, unless otherwise required by mandatory local law.
+  liability_cap:
+    text: Our total liability for any claim relating to the Platform shall not exceed the amount paid by the applicable educational institution for the services giving rise to the claim during the twelve (12) months preceding the event, where applicable.
+  permitted_use:
+  - summary: Lawful educational and administrative use
+    text: You agree to use MyU only for lawful educational and administrative purposes.
+  prohibited_use:
+  - summary: Unauthorized access and malicious code
+    text: Access accounts, systems, or data without authorization.
+  - summary: Spam and harassment
+    text: Use the Platform to distribute spam or unsolicited communications.
+  - summary: Copying, reverse engineering, commercial exploitation
+    text: Copy or reproduce the Platform.
+  rate_or_usage_limits_referenced:
+    text: null
+  redistribution:
+    stance: unstated
+    text: null
+  termination_notice:
+    period: null
+    text: null
+layer: terms_of_service
+layer_version: 0.1.0
+layout: terms
+method: harvested
+model: claude-haiku-5-5
+name: Myu
+provenance_date: '2026-11-10'
+provider_name: Myu
+provider_slug: myu
+slug: myu-terms-of-service
+source_date: '2026-11-10'
+source_filename: myu-terms-of-service.yml
+source_heading: Terms of Service
+source_page: https://myu.co/terms
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nterms_of_service: 0.1.0\nprovider: Myu\naid: myu\nurl: https://myu.co/terms\nsource_date: '2026-11-10'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-10'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\neffective_date: July 5, 2026\npermitted_use:\n- summary: Lawful educational and administrative use\n  text: You agree to use MyU only for lawful educational and administrative purposes.\nprohibited_use:\n- summary: Unauthorized access and malicious code\n  text: Access accounts, systems, or data without authorization.\n- summary: Spam and harassment\n  text: Use the Platform to distribute spam or unsolicited communications.\n- summary: Copying, reverse engineering, commercial exploitation\n  text: Copy or reproduce the Platform.\ncaching:\n\
+  \  stance: unstated\n  max_duration: null\n  text: null\nredistribution:\n  stance: unstated\n  text: null\nattribution:\n  required: null\n  text: null\ngoverning_law:\n  jurisdiction: Jurisdiction of contracting MyU entity\n  text: These Terms shall be governed by and interpreted in accordance with the laws applicable to the jurisdiction\n    in which the contracting MyU entity operates, unless otherwise required by mandatory local law.\nliability_cap:\n  text: Our total liability for any claim relating to the Platform shall not exceed the amount paid by the applicable\n    educational institution for the services giving rise to the claim during the twelve (12) months preceding the\n    event, where applicable.\ntermination_notice:\n  period: null\n  text: null\nchange_notice:\n  period: null\n  text: Updated versions will be posted with a revised \"Last Updated\" date.\nrate_or_usage_limits_referenced:\n  text: null\n"
+source_yaml_url: https://artifacts.apis.io/myu/terms/myu-terms-of-service.yml
+stated_fields:
+- permitted_use
+- prohibited_use
+- governing_law
+- liability_cap
+- change_notice
+summary_line: 7 quoted statements, read from Myu's own page on 2026-11-10.
+synthetic: false
+tags:
+- Company
+- Education
+- EdTech
+- LMS
+- Student Information System
+- K-12
+- Higher Education
+- Software-as-a-Service
+---

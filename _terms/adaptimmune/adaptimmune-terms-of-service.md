@@ -1,0 +1,72 @@
+---
+claim_count: 8
+description: ''
+doc:
+  attribution:
+    required: true
+    text: We require our status (and that of any identified contributors) as the authors of content on our site to always be acknowledged.
+  caching:
+    max_duration: null
+    stance: unstated
+    text: null
+  change_notice:
+    period: null
+    text: We may revise these terms of use at any time by amending this page.
+  governing_law:
+    jurisdiction: England and Wales
+    text: These terms of use, its subject matter and its formation, are governed by English law.
+  liability_cap:
+    text: 'We will not be liable to any user for any loss or damage, whether in contract, tort (including negligence), breach of statutory duty, or otherwise, even if foreseeable, arising under or in connection with: use of, or inability to use, our site'
+  permitted_use:
+  - summary: Access and browse sites
+    text: Use of our sites includes accessing, browsing, or registering to use our sites or receive updates or newsfeeds from our site or through our sites.
+  prohibited_use:
+  - summary: Commercial use of content
+    text: You must not use any part of the content on our site for commercial purposes without obtaining a licence to do so from us or our licensors.
+  - summary: Unauthorized access or attacks
+    text: You must not attempt to gain unauthorized access to our site, the server on which our site is stored or any server, computer or database connected to our site.
+  - summary: Malicious code and denial-of-service
+    text: You must not misuse our site by knowingly introducing viruses, trojans, worms, logic bombs or other material which is malicious or technologically harmful.
+  rate_or_usage_limits_referenced:
+    text: null
+  redistribution:
+    stance: unstated
+    text: null
+  termination_notice:
+    period: null
+    text: null
+layer: terms_of_service
+layer_version: 0.1.0
+layout: terms
+method: harvested
+model: claude-haiku-5-5
+name: Adaptimmune
+provenance_date: '2026-11-09'
+provider_name: Adaptimmune
+provider_slug: adaptimmune
+slug: adaptimmune-terms-of-service
+source_date: '2026-11-09'
+source_filename: adaptimmune-terms-of-service.yml
+source_heading: Terms of Service
+source_page: https://www.adaptimmune.com/terms-of-use
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nterms_of_service: 0.1.0\nprovider: Adaptimmune\naid: adaptimmune\nurl: https://www.adaptimmune.com/terms-of-use\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\neffective_date: null\npermitted_use:\n- summary: Access and browse sites\n  text: Use of our sites includes accessing, browsing, or registering to use our sites or receive updates or newsfeeds\n    from our site or through our sites.\nprohibited_use:\n- summary: Commercial use of content\n  text: You must not use any part of the content on our site for commercial purposes without obtaining a licence\n    to do so from us or our licensors.\n- summary: Unauthorized access or attacks\n  text: You must not\
+  \ attempt to gain unauthorized access to our site, the server on which our site is stored or\n    any server, computer or database connected to our site.\n- summary: Malicious code and denial-of-service\n  text: You must not misuse our site by knowingly introducing viruses, trojans, worms, logic bombs or other material\n    which is malicious or technologically harmful.\ncaching:\n  stance: unstated\n  max_duration: null\n  text: null\nredistribution:\n  stance: unstated\n  text: null\nattribution:\n  required: true\n  text: We require our status (and that of any identified contributors) as the authors of content on our site to\n    always be acknowledged.\ngoverning_law:\n  jurisdiction: England and Wales\n  text: These terms of use, its subject matter and its formation, are governed by English law.\nliability_cap:\n  text: 'We will not be liable to any user for any loss or damage, whether in contract, tort (including negligence),\n    breach of statutory duty, or otherwise, even if foreseeable,\
+  \ arising under or in connection with: use of, or\n    inability to use, our site'\ntermination_notice:\n  period: null\n  text: null\nchange_notice:\n  period: null\n  text: We may revise these terms of use at any time by amending this page.\nrate_or_usage_limits_referenced:\n  text: null\n"
+source_yaml_url: https://artifacts.apis.io/adaptimmune/terms/adaptimmune-terms-of-service.yml
+stated_fields:
+- permitted_use
+- prohibited_use
+- attribution
+- governing_law
+- liability_cap
+- change_notice
+summary_line: 8 quoted statements, read from Adaptimmune's own page on 2026-11-09.
+synthetic: false
+tags:
+- Company
+- Biopharma
+- Immunotherapy
+- TCR
+- Oncology
+---

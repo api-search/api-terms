@@ -1,0 +1,70 @@
+---
+claim_count: 6
+description: ''
+doc:
+  attribution:
+    required: null
+    text: null
+  caching:
+    max_duration: null
+    stance: unstated
+    text: null
+  change_notice:
+    period: 60 days
+    text: We may change pricing with 60 days’ prior notice before your next term.
+  effective_date: 1 August 2025
+  governing_law:
+    jurisdiction: Sweden
+    text: These Terms are governed by Swedish law
+  liability_cap:
+    text: each party’s aggregate liability is limited to the fees paid/payable in the 12 months preceding the event
+  permitted_use:
+  - summary: Non-exclusive access to the Service under these Terms
+    text: Access to, licensing of, and availability of the Service — including the core platform and standard product packages — are non-exclusive and may be offered to any customer that lawfully, properly, and safely uses the Service in accordance with these Terms.
+  prohibited_use:
+  - summary: Reverse engineering, bypassing controls, training competing models
+    text: (c) reverse engineer or bypass controls; (d) use the Service to train competing models without consent;
+  rate_or_usage_limits_referenced:
+    text: null
+  redistribution:
+    stance: unstated
+    text: null
+  termination_notice:
+    period: 60 days
+    text: Subscriptions renew automatically for successive terms unless you cancel no later than 60 days before the end of the current term
+layer: terms_of_service
+layer_version: 0.1.0
+layout: terms
+method: harvested
+model: claude-haiku-5-5
+name: Brickanta
+provenance_date: '2026-11-09'
+provider_name: Brickanta
+provider_slug: brickanta
+slug: brickanta-terms-of-service
+source_date: '2026-11-09'
+source_filename: brickanta-terms-of-service.yml
+source_heading: Terms of Service
+source_page: https://brickanta.com/terms.pdf
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nterms_of_service: 0.1.0\nprovider: Brickanta\naid: brickanta\nurl: https://brickanta.com/terms.pdf\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\neffective_date: 1 August 2025\npermitted_use:\n- summary: Non-exclusive access to the Service under these Terms\n  text: Access to, licensing of, and availability of the Service — including the core platform and standard product\n    packages — are non-exclusive and may be offered to any customer that lawfully, properly, and safely uses the\n    Service in accordance with these Terms.\nprohibited_use:\n- summary: Reverse engineering, bypassing controls, training competing models\n  text: (c) reverse engineer or bypass\
+  \ controls; (d) use the Service to train competing models without consent;\ncaching:\n  stance: unstated\n  max_duration: null\n  text: null\nredistribution:\n  stance: unstated\n  text: null\nattribution:\n  required: null\n  text: null\ngoverning_law:\n  jurisdiction: Sweden\n  text: These Terms are governed by Swedish law\nliability_cap:\n  text: each party’s aggregate liability is limited to the fees paid/payable in the 12 months preceding the event\ntermination_notice:\n  period: 60 days\n  text: Subscriptions renew automatically for successive terms unless you cancel no later than 60 days before the\n    end of the current term\nchange_notice:\n  period: 60 days\n  text: We may change pricing with 60 days’ prior notice before your next term.\nrate_or_usage_limits_referenced:\n  text: null\n"
+source_yaml_url: https://artifacts.apis.io/brickanta/terms/brickanta-terms-of-service.yml
+stated_fields:
+- permitted_use
+- prohibited_use
+- governing_law
+- liability_cap
+- termination_notice
+- change_notice
+summary_line: 6 quoted statements, read from Brickanta's own page on 2026-11-09.
+synthetic: false
+tags:
+- Company
+- Enterprise
+- Artificial Intelligence
+- Construction
+- AI Agents
+- Procurement
+- Compliance
+---

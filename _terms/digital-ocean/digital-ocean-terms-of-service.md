@@ -1,0 +1,455 @@
+---
+api_specs:
+- filename: digital-ocean-account-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Account API
+  slug: digital-ocean-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-account-api-openapi.yml
+- filename: digital-ocean-actions-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Actions API
+  slug: digital-ocean-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-actions-api-openapi.yml
+- filename: digital-ocean-apps-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Apps API
+  slug: digital-ocean-apps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-apps-api-openapi.yml
+- filename: digital-ocean-billing-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Billing API
+  slug: digital-ocean-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-billing-api-openapi.yml
+- filename: digital-ocean-certificates-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Certificates API
+  slug: digital-ocean-certificates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-certificates-api-openapi.yml
+- filename: digital-ocean-databases-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Databases API
+  slug: digital-ocean-databases-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-databases-api-openapi.yml
+- filename: digital-ocean-domains-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Domains API
+  slug: digital-ocean-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-domains-api-openapi.yml
+- filename: digital-ocean-droplets-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Droplets API
+  slug: digital-ocean-droplets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-droplets-api-openapi.yml
+- filename: digital-ocean-firewalls-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Firewalls API
+  slug: digital-ocean-firewalls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-firewalls-api-openapi.yml
+- filename: digital-ocean-floating-ips-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Floating IPs API
+  slug: digital-ocean-floating-ips-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-floating-ips-api-openapi.yml
+- filename: digital-ocean-functions-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Functions API
+  slug: digital-ocean-functions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-functions-api-openapi.yml
+- filename: digital-ocean-images-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Images API
+  slug: digital-ocean-images-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-images-api-openapi.yml
+- filename: digital-ocean-kubernetes-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Kubernetes API
+  slug: digital-ocean-kubernetes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-kubernetes-api-openapi.yml
+- filename: digital-ocean-load-balancers-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Load Balancers API
+  slug: digital-ocean-load-balancers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-load-balancers-api-openapi.yml
+- filename: digital-ocean-monitoring-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Monitoring API
+  slug: digital-ocean-monitoring-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-monitoring-api-openapi.yml
+- filename: digital-ocean-projects-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Projects API
+  slug: digital-ocean-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-projects-api-openapi.yml
+- filename: digital-ocean-regions-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Regions API
+  slug: digital-ocean-regions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-regions-api-openapi.yml
+- filename: digital-ocean-reserved-ips-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Reserved IPs API
+  slug: digital-ocean-reserved-ips-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-reserved-ips-api-openapi.yml
+- filename: digital-ocean-sizes-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Sizes API
+  slug: digital-ocean-sizes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-sizes-api-openapi.yml
+- filename: digital-ocean-snapshots-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Snapshots API
+  slug: digital-ocean-snapshots-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-snapshots-api-openapi.yml
+- filename: digital-ocean-tags-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Tags API
+  slug: digital-ocean-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-tags-api-openapi.yml
+- filename: digital-ocean-uptime-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Uptime API
+  slug: digital-ocean-uptime-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-uptime-api-openapi.yml
+- filename: digital-ocean-vpc-peerings-api-openapi.yml
+  format: yaml
+  label: Digital Ocean VPC Peerings API
+  slug: digital-ocean-vpc-peerings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-vpc-peerings-api-openapi.yml
+- filename: digital-ocean-vpcs-api-openapi.yml
+  format: yaml
+  label: Digital Ocean VP Cs API
+  slug: digital-ocean-vpcs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-vpcs-api-openapi.yml
+- filename: digital-ocean-1-clicks-api-openapi.yml
+  format: yaml
+  label: Digital Ocean 1 Clicks API
+  slug: digital-ocean-1-clicks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-1-clicks-api-openapi.yml
+- filename: digital-ocean-action-gateway-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Action Gateway API
+  slug: digital-ocean-action-gateway-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-action-gateway-api-openapi.yml
+- filename: digital-ocean-add-ons-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Add Ons API
+  slug: digital-ocean-add-ons-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-add-ons-api-openapi.yml
+- filename: digital-ocean-agents-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Agents API
+  slug: digital-ocean-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-agents-api-openapi.yml
+- filename: digital-ocean-approvals-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Approvals API
+  slug: digital-ocean-approvals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-approvals-api-openapi.yml
+- filename: digital-ocean-async-invoke-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Async Invoke API
+  slug: digital-ocean-async-invoke-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-async-invoke-api-openapi.yml
+- filename: digital-ocean-audio-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Audio API
+  slug: digital-ocean-audio-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-audio-api-openapi.yml
+- filename: digital-ocean-batches-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Batches API
+  slug: digital-ocean-batches-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-batches-api-openapi.yml
+- filename: digital-ocean-byoip-prefixes-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Byoip Prefixes API
+  slug: digital-ocean-byoip-prefixes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-byoip-prefixes-api-openapi.yml
+- filename: digital-ocean-cdn-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Cdn API
+  slug: digital-ocean-cdn-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-cdn-api-openapi.yml
+- filename: digital-ocean-code-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Code API
+  slug: digital-ocean-code-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-code-api-openapi.yml
+- filename: digital-ocean-consent-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Consent API
+  slug: digital-ocean-consent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-consent-api-openapi.yml
+- filename: digital-ocean-customers-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Customers API
+  slug: digital-ocean-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-customers-api-openapi.yml
+- filename: digital-ocean-dedicated-inferences-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Dedicated Inferences API
+  slug: digital-ocean-dedicated-inferences-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-dedicated-inferences-api-openapi.yml
+- filename: digital-ocean-embeddings-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Embeddings API
+  slug: digital-ocean-embeddings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-embeddings-api-openapi.yml
+- filename: digital-ocean-gen-ai-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Gen Ai API
+  slug: digital-ocean-gen-ai-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-gen-ai-api-openapi.yml
+- filename: digital-ocean-insights-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Insights API
+  slug: digital-ocean-insights-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-insights-api-openapi.yml
+- filename: digital-ocean-messages-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Messages API
+  slug: digital-ocean-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-messages-api-openapi.yml
+- filename: digital-ocean-microvms-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Microvms API
+  slug: digital-ocean-microvms-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-microvms-api-openapi.yml
+- filename: digital-ocean-models-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Models API
+  slug: digital-ocean-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-models-api-openapi.yml
+- filename: digital-ocean-nfs-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Nfs API
+  slug: digital-ocean-nfs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-nfs-api-openapi.yml
+- filename: digital-ocean-organizations-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Organizations API
+  slug: digital-ocean-organizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-organizations-api-openapi.yml
+- filename: digital-ocean-partner-network-connect-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Partner Network Connect API
+  slug: digital-ocean-partner-network-connect-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-partner-network-connect-api-openapi.yml
+- filename: digital-ocean-registries-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Registries API
+  slug: digital-ocean-registries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-registries-api-openapi.yml
+- filename: digital-ocean-registry-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Registry API
+  slug: digital-ocean-registry-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-registry-api-openapi.yml
+- filename: digital-ocean-reports-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Reports API
+  slug: digital-ocean-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-reports-api-openapi.yml
+- filename: digital-ocean-reserved-ipv6-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Reserved Ipv6 API
+  slug: digital-ocean-reserved-ipv6-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-reserved-ipv6-api-openapi.yml
+- filename: digital-ocean-responses-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Responses API
+  slug: digital-ocean-responses-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-responses-api-openapi.yml
+- filename: digital-ocean-security-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Security API
+  slug: digital-ocean-security-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-security-api-openapi.yml
+- filename: digital-ocean-signals-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Signals API
+  slug: digital-ocean-signals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-signals-api-openapi.yml
+- filename: digital-ocean-spaces-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Spaces API
+  slug: digital-ocean-spaces-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-spaces-api-openapi.yml
+- filename: digital-ocean-systemone-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Systemone API
+  slug: digital-ocean-systemone-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-systemone-api-openapi.yml
+- filename: digital-ocean-tools-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Tools API
+  slug: digital-ocean-tools-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-tools-api-openapi.yml
+- filename: digital-ocean-upload-url-api-openapi.yml
+  format: yaml
+  label: Digital Ocean <upload Url> API
+  slug: digital-ocean-upload-url-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-upload-url-api-openapi.yml
+- filename: digital-ocean-vector-databases-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Vector Databases API
+  slug: digital-ocean-vector-databases-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-vector-databases-api-openapi.yml
+- filename: digital-ocean-videos-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Videos API
+  slug: digital-ocean-videos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-videos-api-openapi.yml
+- filename: digital-ocean-volumes-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Volumes API
+  slug: digital-ocean-volumes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-volumes-api-openapi.yml
+- filename: digital-ocean-vpc-nat-gateways-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Vpc Nat Gateways API
+  slug: digital-ocean-vpc-nat-gateways-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-vpc-nat-gateways-api-openapi.yml
+- filename: digital-ocean-chat-completions-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Chat Completions API
+  slug: digital-ocean-chat-completions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-chat-completions-api-openapi.yml
+claim_count: 11
+description: ''
+doc:
+  attribution:
+    required: null
+    text: null
+  caching:
+    max_duration: null
+    stance: unstated
+    text: null
+  change_notice:
+    period: null
+    text: If DigitalOcean updates this TOS, DigitalOcean may provide notice of such updates, such as by sending an email notification to the email address listed in your Account
+  effective_date: Last Updated on August 22, 2026
+  governing_law:
+    jurisdiction: Delaware, USA
+    text: This TOS and any dispute related thereto (including under Section 13) is governed by the laws of the State of Delaware without regard to conflict of law principles.
+  liability_cap:
+    text: is limited to the amount you have paid to us for the Services at issue in the month prior to the event or circumstance giving rise to the claim.
+  permitted_use:
+  - summary: Limited access licence
+    text: DigitalOcean grants you a limited, non-exclusive, non-transferable, non-sublicensable, revocable license to access and use the Websites and/or Services as described in and subject to this TOS.
+  - summary: Use as expressly authorized
+    text: You may only use the Websites and Services as expressly authorized by us and as set forth in this TOS
+  prohibited_use:
+  - summary: No reverse engineering
+    text: decipher, decompile, disassemble, reverse engineer or otherwise attempt to derive any source code or underlying ideas or algorithms
+  - summary: No derivative works
+    text: (ii) modify, translate, or otherwise create derivative works of any part of the Websites or Services
+  - summary: Acceptable Use Policy violations
+    text: You must use the Websites and Services in accordance with our AUP, which is incorporated by reference.
+  rate_or_usage_limits_referenced:
+    text: The Beta Service may be subject to usage limits, may change or be discontinued at any time
+  redistribution:
+    stance: prohibited
+    text: No part of DigitalOcean’s Website may be reproduced, modified, or distributed in any form or manner without the prior written permission of DigitalOcean.
+  termination_notice:
+    period: thirty (30) days
+    text: You may terminate your use of the Services if DigitalOcean materially breaches this TOS and fails to cure such breach within thirty (30) days after written notice.
+layer: terms_of_service
+layer_version: 0.1.0
+layout: terms
+method: harvested
+model: claude-haiku-5-5
+name: Digital Ocean
+provenance_date: '2026-11-09'
+provider_name: Digital Ocean
+provider_slug: digital-ocean
+slug: digital-ocean-terms-of-service
+source_date: '2026-11-09'
+source_filename: digital-ocean-terms-of-service.yml
+source_heading: Terms of Service
+source_page: https://www.digitalocean.com/legal/terms-of-service-agreement
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nterms_of_service: 0.1.0\nprovider: Digital Ocean\naid: digital-ocean\nurl: https://www.digitalocean.com/legal/terms-of-service-agreement\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\n  truncated: true\neffective_date: Last Updated on August 22, 2026\npermitted_use:\n- summary: Limited access licence\n  text: DigitalOcean grants you a limited, non-exclusive, non-transferable, non-sublicensable, revocable license\n    to access and use the Websites and/or Services as described in and subject to this TOS.\n- summary: Use as expressly authorized\n  text: You may only use the Websites and Services as expressly authorized by us and as set forth in this TOS\nprohibited_use:\n\
+  - summary: No reverse engineering\n  text: decipher, decompile, disassemble, reverse engineer or otherwise attempt to derive any source code or underlying\n    ideas or algorithms\n- summary: No derivative works\n  text: (ii) modify, translate, or otherwise create derivative works of any part of the Websites or Services\n- summary: Acceptable Use Policy violations\n  text: You must use the Websites and Services in accordance with our AUP, which is incorporated by reference.\ncaching:\n  stance: unstated\n  max_duration: null\n  text: null\nredistribution:\n  stance: prohibited\n  text: No part of DigitalOcean’s Website may be reproduced, modified, or distributed in any form or manner without\n    the prior written permission of DigitalOcean.\nattribution:\n  required: null\n  text: null\ngoverning_law:\n  jurisdiction: Delaware, USA\n  text: This TOS and any dispute related thereto (including under Section 13) is governed by the laws of the State\n    of Delaware without regard to conflict\
+  \ of law principles.\nliability_cap:\n  text: is limited to the amount you have paid to us for the Services at issue in the month prior to the event or\n    circumstance giving rise to the claim.\ntermination_notice:\n  period: thirty (30) days\n  text: You may terminate your use of the Services if DigitalOcean materially breaches this TOS and fails to cure\n    such breach within thirty (30) days after written notice.\nchange_notice:\n  period: null\n  text: If DigitalOcean updates this TOS, DigitalOcean may provide notice of such updates, such as by sending an\n    email notification to the email address listed in your Account\nrate_or_usage_limits_referenced:\n  text: The Beta Service may be subject to usage limits, may change or be discontinued at any time\n"
+source_yaml_url: https://artifacts.apis.io/digital-ocean/terms/digital-ocean-terms-of-service.yml
+stated_fields:
+- permitted_use
+- prohibited_use
+- redistribution
+- governing_law
+- liability_cap
+- termination_notice
+- change_notice
+- rate_or_usage_limits_referenced
+summary_line: 11 quoted statements, read from Digital Ocean's own page on 2026-11-09.
+synthetic: false
+tags:
+- Cloud
+- Compute
+- Servers
+- Infrastructure
+---

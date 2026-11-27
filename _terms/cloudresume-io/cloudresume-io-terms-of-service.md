@@ -65,7 +65,7 @@ summary_line: 8 quoted statements, read from cloudresume.io's own page on 2026-1
 synthetic: false
 tags:
 - Company
-- Resumes
+- Resume
 - Resume Builder
 - Careers
 - Artificial Intelligence

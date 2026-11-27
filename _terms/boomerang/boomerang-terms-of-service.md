@@ -1,0 +1,72 @@
+---
+claim_count: 6
+description: ''
+doc:
+  attribution:
+    required: null
+    text: null
+  caching:
+    max_duration: null
+    stance: unstated
+    text: null
+  change_notice:
+    period: null
+    text: You will be notified of such changes by email, account notification, or a notice posted on the Service.
+  effective_date: 'Last Updated: March 13, 2017'
+  governing_law:
+    jurisdiction: California, USA
+    text: This Agreement shall be governed by and construed in accordance with the laws of the state of California
+  liability_cap:
+    text: null
+  permitted_use:
+  - summary: Limited license to reproduce and display content
+    text: Baydin hereby grants You a limited, revocable, non-sublicensable license to reproduce and display such content (excluding any software code)
+  prohibited_use:
+  - summary: Reverse engineering and derivatives
+    text: reverse engineer, disassemble, decompile or otherwise attempt to discover the source code or underlying algorithms of all or any part of the Service
+  - summary: Commercial use of Service
+    text: (iii) rent, lease, or use the Service for any direct commercial purpose
+  rate_or_usage_limits_referenced:
+    text: null
+  redistribution:
+    stance: prohibited
+    text: Except as expressly authorized by Baydin in writing, You shall not sell, license, rent, modify, distribute, copy, reproduce, transmit, publicly display, publicly perform, publish, adapt, edit or create derivative works from such content.
+  termination_notice:
+    period: null
+    text: null
+layer: terms_of_service
+layer_version: 0.1.0
+layout: terms
+method: harvested
+model: claude-haiku-5-5
+name: Boomerang
+provenance_date: '2026-11-09'
+provider_name: Boomerang
+provider_slug: boomerang
+slug: boomerang-terms-of-service
+source_date: '2026-11-09'
+source_filename: boomerang-terms-of-service.yml
+source_heading: Terms of Service
+source_page: https://www.boomeranggmail.com/terms.html
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nterms_of_service: 0.1.0\nprovider: Boomerang\naid: boomerang\nurl: https://www.boomeranggmail.com/terms.html\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\neffective_date: 'Last Updated: March 13, 2017'\npermitted_use:\n- summary: Limited license to reproduce and display content\n  text: Baydin hereby grants You a limited, revocable, non-sublicensable license to reproduce and display such content\n    (excluding any software code)\nprohibited_use:\n- summary: Reverse engineering and derivatives\n  text: reverse engineer, disassemble, decompile or otherwise attempt to discover the source code or underlying\n    algorithms of all or any part of the Service\n\
+  - summary: Commercial use of Service\n  text: (iii) rent, lease, or use the Service for any direct commercial purpose\ncaching:\n  stance: unstated\n  max_duration: null\n  text: null\nredistribution:\n  stance: prohibited\n  text: Except as expressly authorized by Baydin in writing, You shall not sell, license, rent, modify, distribute,\n    copy, reproduce, transmit, publicly display, publicly perform, publish, adapt, edit or create derivative works\n    from such content.\nattribution:\n  required: null\n  text: null\ngoverning_law:\n  jurisdiction: California, USA\n  text: This Agreement shall be governed by and construed in accordance with the laws of the state of California\nliability_cap:\n  text: null\ntermination_notice:\n  period: null\n  text: null\nchange_notice:\n  period: null\n  text: You will be notified of such changes by email, account notification, or a notice posted on the Service.\nrate_or_usage_limits_referenced:\n  text: null\n"
+source_yaml_url: https://artifacts.apis.io/boomerang/terms/boomerang-terms-of-service.yml
+stated_fields:
+- permitted_use
+- prohibited_use
+- redistribution
+- governing_law
+- change_notice
+summary_line: 6 quoted statements, read from Boomerang's own page on 2026-11-09.
+synthetic: false
+tags:
+- Company
+- Productivity
+- Email
+- Scheduling
+- Meetings
+- Task Management
+- Gmail
+- Outlook
+---

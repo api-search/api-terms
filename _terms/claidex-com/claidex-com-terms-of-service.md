@@ -1,0 +1,67 @@
+---
+claim_count: 7
+description: ''
+doc:
+  attribution:
+    required: null
+    text: null
+  caching:
+    max_duration: null
+    stance: unstated
+    text: null
+  change_notice:
+    period: null
+    text: We may update these Terms from time to time.
+  governing_law:
+    jurisdiction: null
+    text: These Terms are governed by and construed in accordance with the laws of [Jurisdiction].
+  liability_cap:
+    text: To the maximum extent permitted by law, Claidex shall not be liable for indirect, incidental, or consequential damages arising from your use of the service.
+  permitted_use:
+  - summary: Lawful use of the service
+    text: You agree to use Claidex only for lawful purposes and in accordance with these Terms.
+  prohibited_use:
+  - summary: Misuse, disruption, unauthorized access, unlawful use
+    text: 'You may not: Misuse or disrupt the service Attempt unauthorized access Use the service to violate laws or regulations'
+  rate_or_usage_limits_referenced:
+    text: null
+  redistribution:
+    stance: conditional
+    text: You may not copy, modify, or distribute them without permission.
+  termination_notice:
+    period: null
+    text: We may suspend or terminate your access to the service if you violate these Terms or if required to comply with legal obligations.
+layer: terms_of_service
+layer_version: 0.1.0
+layout: terms
+method: harvested
+model: claude-haiku-5-5
+name: Claidex
+provenance_date: '2026-11-09'
+provider_name: Claidex
+provider_slug: claidex-com
+slug: claidex-com-terms-of-service
+source_date: '2026-11-09'
+source_filename: claidex-com-terms-of-service.yml
+source_heading: Terms of Service
+source_page: https://claidex.com/legal/terms-conditions
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nterms_of_service: 0.1.0\nprovider: Claidex\naid: claidex-com\nurl: https://claidex.com/legal/terms-conditions\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\neffective_date: null\npermitted_use:\n- summary: Lawful use of the service\n  text: You agree to use Claidex only for lawful purposes and in accordance with these Terms.\nprohibited_use:\n- summary: Misuse, disruption, unauthorized access, unlawful use\n  text: 'You may not: Misuse or disrupt the service Attempt unauthorized access Use the service to violate laws\n    or regulations'\ncaching:\n  stance: unstated\n  max_duration: null\n  text: null\nredistribution:\n  stance: conditional\n  text: You may\
+  \ not copy, modify, or distribute them without permission.\nattribution:\n  required: null\n  text: null\ngoverning_law:\n  jurisdiction: null\n  text: These Terms are governed by and construed in accordance with the laws of [Jurisdiction].\nliability_cap:\n  text: To the maximum extent permitted by law, Claidex shall not be liable for indirect, incidental, or consequential\n    damages arising from your use of the service.\ntermination_notice:\n  period: null\n  text: We may suspend or terminate your access to the service if you violate these Terms or if required to comply\n    with legal obligations.\nchange_notice:\n  period: null\n  text: We may update these Terms from time to time.\nrate_or_usage_limits_referenced:\n  text: null\n"
+source_yaml_url: https://artifacts.apis.io/claidex-com/terms/claidex-com-terms-of-service.yml
+stated_fields:
+- permitted_use
+- prohibited_use
+- redistribution
+- governing_law
+- liability_cap
+- termination_notice
+- change_notice
+summary_line: 7 quoted statements, read from Claidex's own page on 2026-11-09.
+synthetic: false
+tags:
+- Biomedicine
+- Clinical Trials
+- Drug Discovery
+- Research
+---

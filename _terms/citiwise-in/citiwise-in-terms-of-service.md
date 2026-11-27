@@ -1,0 +1,125 @@
+---
+api_specs:
+- filename: citiwise-in-check-api-openapi.yml
+  format: yaml
+  label: Citiwise Check API
+  slug: citiwise-in-check-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citiwise-in/openapi/citiwise-in-check-api-openapi.yml
+- filename: citiwise-in-clause-api-openapi.yml
+  format: yaml
+  label: Citiwise Clause API
+  slug: citiwise-in-clause-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citiwise-in/openapi/citiwise-in-clause-api-openapi.yml
+- filename: citiwise-in-compare-api-openapi.yml
+  format: yaml
+  label: Citiwise Compare API
+  slug: citiwise-in-compare-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citiwise-in/openapi/citiwise-in-compare-api-openapi.yml
+- filename: citiwise-in-dxf-api-openapi.yml
+  format: yaml
+  label: Citiwise Dxf API
+  slug: citiwise-in-dxf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citiwise-in/openapi/citiwise-in-dxf-api-openapi.yml
+- filename: citiwise-in-feasibility-api-openapi.yml
+  format: yaml
+  label: Citiwise Feasibility API
+  slug: citiwise-in-feasibility-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citiwise-in/openapi/citiwise-in-feasibility-api-openapi.yml
+- filename: citiwise-in-find-api-openapi.yml
+  format: yaml
+  label: Citiwise Find API
+  slug: citiwise-in-find-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citiwise-in/openapi/citiwise-in-find-api-openapi.yml
+- filename: citiwise-in-pdf-api-openapi.yml
+  format: yaml
+  label: Citiwise PDF API
+  slug: citiwise-in-pdf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citiwise-in/openapi/citiwise-in-pdf-api-openapi.yml
+- filename: citiwise-in-plot-api-openapi.yml
+  format: yaml
+  label: Citiwise Plot API
+  slug: citiwise-in-plot-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citiwise-in/openapi/citiwise-in-plot-api-openapi.yml
+- filename: citiwise-in-regulation-api-openapi.yml
+  format: yaml
+  label: Citiwise Regulation API
+  slug: citiwise-in-regulation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citiwise-in/openapi/citiwise-in-regulation-api-openapi.yml
+- filename: citiwise-in-search-api-openapi.yml
+  format: yaml
+  label: Citiwise Search API
+  slug: citiwise-in-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citiwise-in/openapi/citiwise-in-search-api-openapi.yml
+- filename: citiwise-in-towns-api-openapi.yml
+  format: yaml
+  label: Citiwise Towns API
+  slug: citiwise-in-towns-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citiwise-in/openapi/citiwise-in-towns-api-openapi.yml
+claim_count: 3
+description: ''
+doc:
+  attribution:
+    required: null
+    text: null
+  caching:
+    max_duration: null
+    stance: unstated
+    text: null
+  change_notice:
+    period: null
+    text: Citiwise may change, limit or withdraw any part of the service.
+  governing_law:
+    jurisdiction: India
+    text: These terms are governed by the laws of India.
+  liability_cap:
+    text: As far as the law allows, we are not liable for any loss that comes from using it.
+  rate_or_usage_limits_referenced:
+    text: null
+  redistribution:
+    stance: unstated
+    text: null
+  termination_notice:
+    period: null
+    text: null
+layer: terms_of_service
+layer_version: 0.1.0
+layout: terms
+method: harvested
+model: claude-haiku-5-5
+name: Citiwise
+provenance_date: '2026-11-09'
+provider_name: Citiwise
+provider_slug: citiwise-in
+slug: citiwise-in-terms-of-service
+source_date: '2026-11-09'
+source_filename: citiwise-in-terms-of-service.yml
+source_heading: Terms of Service
+source_page: https://citiwise.in/terms
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nterms_of_service: 0.1.0\nprovider: Citiwise\naid: citiwise-in\nurl: https://citiwise.in/terms\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\neffective_date: null\npermitted_use: []\nprohibited_use: []\ncaching:\n  stance: unstated\n  max_duration: null\n  text: null\nredistribution:\n  stance: unstated\n  text: null\nattribution:\n  required: null\n  text: null\ngoverning_law:\n  jurisdiction: India\n  text: These terms are governed by the laws of India.\nliability_cap:\n  text: As far as the law allows, we are not liable for any loss that comes from using it.\ntermination_notice:\n  period: null\n  text: null\nchange_notice:\n  period: null\n  text: Citiwise\
+  \ may change, limit or withdraw any part of the service.\nrate_or_usage_limits_referenced:\n  text: null\n"
+source_yaml_url: https://artifacts.apis.io/citiwise-in/terms/citiwise-in-terms-of-service.yml
+stated_fields:
+- governing_law
+- liability_cap
+- change_notice
+summary_line: 3 quoted statements, read from Citiwise's own page on 2026-11-09.
+synthetic: false
+tags:
+- Real Estate
+- India
+- Urban Planning
+- Land Use
+- Mapping
+---

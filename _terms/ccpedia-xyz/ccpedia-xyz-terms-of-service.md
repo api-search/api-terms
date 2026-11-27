@@ -1,0 +1,85 @@
+---
+api_specs:
+- filename: ccpedia-xyz-openapi.yml
+  format: yaml
+  label: CCPEDIA REST API
+  slug: ccpedia-rest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ccpedia-xyz/openapi/ccpedia-xyz-openapi.yml
+claim_count: 11
+description: ''
+doc:
+  attribution:
+    required: true
+    text: always link back to the source
+  caching:
+    max_duration: null
+    stance: unstated
+    text: null
+  change_notice:
+    period: null
+    text: We may modify or shut down any part of the service at any time.
+  effective_date: 'Last updated: 2026-09-21'
+  governing_law:
+    jurisdiction: null
+    text: null
+  liability_cap:
+    text: To the maximum extent allowed by law, Unity Nodes is not liable for any damages arising from your use of the site.
+  permitted_use:
+  - summary: Free read-only aggregator search
+    text: CCPEDIA is a free, read-only aggregator that pulls publicly available content from several Canton Network sources into one place
+  - summary: Search across aggregated sources
+    text: and lets you search across all of them.
+  prohibited_use:
+  - summary: No scrapers or bulk scripted queries
+    text: Hammer the site or its API with scrapers, bots, or scripted bulk queries.
+  - summary: No bypassing rate limits or safeguards
+    text: Try to bypass rate limits or other technical safeguards.
+  - summary: No personal data or secrets
+    text: Submit other people's personal data, secrets, or confidential material.
+  - summary: No illegal or harmful content
+    text: Use the site to produce illegal or harmful content.
+  rate_or_usage_limits_referenced:
+    text: Try to bypass rate limits or other technical safeguards.
+  redistribution:
+    stance: unstated
+    text: Nothing on CCPEDIA transfers copyright or grants new rights to anyone.
+  termination_notice:
+    period: null
+    text: We may block traffic that violates this without notice.
+layer: terms_of_service
+layer_version: 0.1.0
+layout: terms
+method: harvested
+model: claude-haiku-5-5
+name: CCPEDIA
+provenance_date: '2026-11-09'
+provider_name: CCPEDIA
+provider_slug: ccpedia-xyz
+slug: ccpedia-xyz-terms-of-service
+source_date: '2026-11-09'
+source_filename: ccpedia-xyz-terms-of-service.yml
+source_heading: Terms of Service
+source_page: https://ccpedia.xyz/terms
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nterms_of_service: 0.1.0\nprovider: CCPEDIA\naid: ccpedia-xyz\nurl: https://ccpedia.xyz/terms\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\neffective_date: 'Last updated: 2026-09-21'\npermitted_use:\n- summary: Free read-only aggregator search\n  text: CCPEDIA is a free, read-only aggregator that pulls publicly available content from several Canton Network\n    sources into one place\n- summary: Search across aggregated sources\n  text: and lets you search across all of them.\nprohibited_use:\n- summary: No scrapers or bulk scripted queries\n  text: Hammer the site or its API with scrapers, bots, or scripted bulk queries.\n- summary: No bypassing rate limits\
+  \ or safeguards\n  text: Try to bypass rate limits or other technical safeguards.\n- summary: No personal data or secrets\n  text: Submit other people's personal data, secrets, or confidential material.\n- summary: No illegal or harmful content\n  text: Use the site to produce illegal or harmful content.\ncaching:\n  stance: unstated\n  max_duration: null\n  text: null\nredistribution:\n  stance: unstated\n  text: Nothing on CCPEDIA transfers copyright or grants new rights to anyone.\nattribution:\n  required: true\n  text: always link back to the source\ngoverning_law:\n  jurisdiction: null\n  text: null\nliability_cap:\n  text: To the maximum extent allowed by law, Unity Nodes is not liable for any damages arising from your use of\n    the site.\ntermination_notice:\n  period: null\n  text: We may block traffic that violates this without notice.\nchange_notice:\n  period: null\n  text: We may modify or shut down any part of the service at any time.\nrate_or_usage_limits_referenced:\n\
+  \  text: Try to bypass rate limits or other technical safeguards.\n"
+source_yaml_url: https://artifacts.apis.io/ccpedia-xyz/terms/ccpedia-xyz-terms-of-service.yml
+stated_fields:
+- permitted_use
+- prohibited_use
+- attribution
+- liability_cap
+- termination_notice
+- change_notice
+- rate_or_usage_limits_referenced
+summary_line: 11 quoted statements, read from CCPEDIA's own page on 2026-11-09.
+synthetic: false
+tags:
+- Company
+- Blockchain
+- Knowledge Hub
+- Canton Network
+- Open Data
+---

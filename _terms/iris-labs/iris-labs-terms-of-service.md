@@ -1,0 +1,74 @@
+---
+claim_count: 10
+description: ''
+doc:
+  attribution:
+    required: null
+    text: null
+  caching:
+    max_duration: null
+    stance: prohibited
+    text: You must not reproduce, distribute, modify, create derivative works of, publicly display, publicly perform, republish, download, store, or transmit any of the material on our Service except for your personal use.
+  change_notice:
+    period: null
+    text: All changes are effective immediately when we post them, and your continued use of the Service following the posting of revised Terms of Use means that you accept and agree to the changes.
+  governing_law:
+    jurisdiction: Delaware, USA
+    text: These Terms of Use are governed by the laws of the State of Delaware without giving effect to any principles of conflict of law.
+  liability_cap:
+    text: IN NO EVENT WILL IRIS LABS, ITS AFFILIATES OR THEIR LICENSORS, SERVICE PROVIDERS, EMPLOYEES, AGENTS, OFFICERS OR DIRECTORS BE LIABLE FOR DAMAGES OF ANY KIND
+  permitted_use:
+  - summary: Personal use of service
+    text: These Terms of Use permit you to use the Service for your personal use only.
+  prohibited_use:
+  - summary: Unlawful use
+    text: You agree not to use the Service in any way that violates any applicable federal, state, local or international law or regulation
+  - summary: Reproduction and distribution of material
+    text: You must not reproduce, distribute, modify, create derivative works of, publicly display, publicly perform, republish, download, store, or transmit any of the material on our Service except for your personal use.
+  - summary: Use of trademarks
+    text: You may not use, copy, reproduce, republish, upload, post, transmit, distribute, or modify any of the Marks in any way
+  rate_or_usage_limits_referenced:
+    text: null
+  redistribution:
+    stance: prohibited
+    text: You must not reproduce, distribute, modify, create derivative works of, publicly display, publicly perform, republish, download, store, or transmit any of the material on our Service except for your personal use.
+  termination_notice:
+    period: null
+    text: We reserve the right to suspend or terminate your account in accordance with our Terms of Service.
+layer: terms_of_service
+layer_version: 0.1.0
+layout: terms
+method: harvested
+model: claude-haiku-5-5
+name: Iris Labs
+provenance_date: '2026-11-09'
+provider_name: Iris Labs
+provider_slug: iris-labs
+slug: iris-labs-terms-of-service
+source_date: '2026-11-09'
+source_filename: iris-labs-terms-of-service.yml
+source_heading: Terms of Service
+source_page: https://irislabs.com/terms-conditions/
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nterms_of_service: 0.1.0\nprovider: Iris Labs\naid: iris-labs\nurl: https://irislabs.com/terms-conditions/\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\neffective_date: null\npermitted_use:\n- summary: Personal use of service\n  text: These Terms of Use permit you to use the Service for your personal use only.\nprohibited_use:\n- summary: Unlawful use\n  text: You agree not to use the Service in any way that violates any applicable federal, state, local or international\n    law or regulation\n- summary: Reproduction and distribution of material\n  text: You must not reproduce, distribute, modify, create derivative works of, publicly display, publicly perform,\n\
+  \    republish, download, store, or transmit any of the material on our Service except for your personal use.\n- summary: Use of trademarks\n  text: You may not use, copy, reproduce, republish, upload, post, transmit, distribute, or modify any of the Marks\n    in any way\ncaching:\n  stance: prohibited\n  max_duration: null\n  text: You must not reproduce, distribute, modify, create derivative works of, publicly display, publicly perform,\n    republish, download, store, or transmit any of the material on our Service except for your personal use.\nredistribution:\n  stance: prohibited\n  text: You must not reproduce, distribute, modify, create derivative works of, publicly display, publicly perform,\n    republish, download, store, or transmit any of the material on our Service except for your personal use.\nattribution:\n  required: null\n  text: null\ngoverning_law:\n  jurisdiction: Delaware, USA\n  text: These Terms of Use are governed by the laws of the State of Delaware without giving\
+  \ effect to any principles\n    of conflict of law.\nliability_cap:\n  text: IN NO EVENT WILL IRIS LABS, ITS AFFILIATES OR THEIR LICENSORS, SERVICE PROVIDERS, EMPLOYEES, AGENTS, OFFICERS\n    OR DIRECTORS BE LIABLE FOR DAMAGES OF ANY KIND\ntermination_notice:\n  period: null\n  text: We reserve the right to suspend or terminate your account in accordance with our Terms of Service.\nchange_notice:\n  period: null\n  text: All changes are effective immediately when we post them, and your continued use of the Service following\n    the posting of revised Terms of Use means that you accept and agree to the changes.\nrate_or_usage_limits_referenced:\n  text: null\n"
+source_yaml_url: https://artifacts.apis.io/iris-labs/terms/iris-labs-terms-of-service.yml
+stated_fields:
+- permitted_use
+- prohibited_use
+- caching
+- redistribution
+- governing_law
+- liability_cap
+- termination_notice
+- change_notice
+summary_line: 10 quoted statements, read from Iris Labs's own page on 2026-11-09.
+synthetic: false
+tags:
+- Company
+- Imaging
+- Healthcare
+- Data Analytics
+- Artificial Intelligence
+---

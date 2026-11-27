@@ -71,11 +71,11 @@ summary_line: 11 quoted statements, read from CodeStringers's own page on 2026-1
 synthetic: false
 tags:
 - Company
-- Agentic AI
+- AI Agents
 - Business Systems Integration
 - Custom Software Development
 - Consulting
 - Zoho
-- Model Context Protocol
-- Managed Services
+- MCP
+- Managed Service
 ---

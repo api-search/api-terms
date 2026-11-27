@@ -1,0 +1,68 @@
+---
+claim_count: 6
+description: ''
+doc:
+  attribution:
+    required: null
+    text: null
+  caching:
+    max_duration: null
+    stance: unstated
+    text: null
+  change_notice:
+    period: null
+    text: null
+  governing_law:
+    jurisdiction: null
+    text: null
+  liability_cap:
+    text: nobody can be held responsible for any negative consequences resulting out of information derived from this community.
+  prohibited_use:
+  - summary: No commercial use
+    text: Users may not use the forum for (commercial) activities such as the advertising or sale of products or services, the sending of commercial messages (spam), the offering of (interactive) games or the advertising of other chat forums or websites.
+  - summary: No illegal or copyrighted content
+    text: Users may not post any pornographic or otherwise offensive material, share illegal or copyrighted content
+  - summary: No multiple accounts
+    text: It is not allowed to own multiple accounts on this community.
+  - summary: No sharing of private information
+    text: Please refrain from sharing personal information (telephone numbers, email addresses, etc.) of yourself, other people or companies.
+  rate_or_usage_limits_referenced:
+    text: null
+  redistribution:
+    stance: unstated
+    text: null
+  termination_notice:
+    period: null
+    text: ultimately can cause users to be denied access to the community
+layer: terms_of_service
+layer_version: 0.1.0
+layout: terms
+method: harvested
+model: claude-haiku-5-5
+name: Apttus
+provenance_date: '2026-11-09'
+provider_name: Apttus
+provider_slug: apttus
+slug: apttus-terms-of-service
+source_date: '2026-11-09'
+source_filename: apttus-terms-of-service.yml
+source_heading: Terms of Service
+source_page: https://community.conga.com/site/terms
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nterms_of_service: 0.1.0\nprovider: Apttus\naid: apttus\nurl: https://community.conga.com/site/terms\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\neffective_date: null\npermitted_use: []\nprohibited_use:\n- summary: No commercial use\n  text: Users may not use the forum for (commercial) activities such as the advertising or sale of products or services,\n    the sending of commercial messages (spam), the offering of (interactive) games or the advertising of other chat\n    forums or websites.\n- summary: No illegal or copyrighted content\n  text: Users may not post any pornographic or otherwise offensive material, share illegal or copyrighted content\n- summary:\
+  \ No multiple accounts\n  text: It is not allowed to own multiple accounts on this community.\n- summary: No sharing of private information\n  text: Please refrain from sharing personal information (telephone numbers, email addresses, etc.) of yourself,\n    other people or companies.\ncaching:\n  stance: unstated\n  max_duration: null\n  text: null\nredistribution:\n  stance: unstated\n  text: null\nattribution:\n  required: null\n  text: null\ngoverning_law:\n  jurisdiction: null\n  text: null\nliability_cap:\n  text: nobody can be held responsible for any negative consequences resulting out of information derived from this\n    community.\ntermination_notice:\n  period: null\n  text: ultimately can cause users to be denied access to the community\nchange_notice:\n  period: null\n  text: null\nrate_or_usage_limits_referenced:\n  text: null\n"
+source_yaml_url: https://artifacts.apis.io/apttus/terms/apttus-terms-of-service.yml
+stated_fields:
+- prohibited_use
+- liability_cap
+- termination_notice
+summary_line: 6 quoted statements, read from Apttus's own page on 2026-11-09.
+synthetic: false
+tags:
+- Software-as-a-Service
+- CPQ
+- Contract Lifecycle Management
+- Document Automation
+- Quote-to-Cash
+- Company
+---
