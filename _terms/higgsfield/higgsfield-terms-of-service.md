@@ -68,7 +68,7 @@ method: harvested
 model: claude-haiku-5-5
 name: Higgsfield
 provenance_date: '2026-11-09'
-provider_name: Higgsfield
+provider_name: Higgsfield AI
 provider_slug: higgsfield
 slug: higgsfield-terms-of-service
 source_date: '2026-11-09'

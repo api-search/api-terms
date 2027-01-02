@@ -70,7 +70,7 @@ synthetic: false
 tags:
 - Education
 - E-Learning
-- HigherEd
+- Higher ED
 - Veterans
 - Accreditation
 ---

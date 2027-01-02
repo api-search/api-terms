@@ -85,5 +85,5 @@ tags:
 - Data
 - Russian
 - Data Enrichment
-- AddressStandardization
+- Address Standardization
 ---

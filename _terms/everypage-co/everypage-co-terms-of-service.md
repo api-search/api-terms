@@ -117,7 +117,7 @@ synthetic: false
 tags:
 - PDF
 - Document Sharing
-- ReaderAnalytics
+- Reader Analytics
 - Privacy
 - Software-as-a-Service
 ---

@@ -52,6 +52,6 @@ tags:
 - Company
 - Home Improvement
 - Clinics
-- PayPerBooking
+- Pay Per Booking
 - Digital Marketing
 ---

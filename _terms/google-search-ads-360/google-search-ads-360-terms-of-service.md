@@ -12,12 +12,6 @@ api_specs:
   slug: google-search-ads-360-conversion-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-conversion-api-openapi.yml
-- filename: google-search-ads-360-customers-api-openapi.yml
-  format: yaml
-  label: Google Search Ads 360 Reporting Customers API
-  slug: google-search-ads-360-customers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-customers-api-openapi.yml
 - filename: google-search-ads-360-geotargetconstants-api-openapi.yml
   format: yaml
   label: Google Search Ads 360 Reporting Geo Target Constants API
@@ -108,6 +102,18 @@ api_specs:
   slug: google-search-ads-360-v23-listplannableuserlists-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-v23-listplannableuserlists-api-openapi.yml
+- filename: google-search-ads-360-google-search-ads-360-reporting-api-api-openapi.yml
+  format: yaml
+  label: Google Search Ads 360 Reporting Google Search Ads 360 Reporting API
+  slug: google-search-ads-360-google-search-ads-360-reporting-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-google-search-ads-360-reporting-api-api-openapi.yml
+- filename: google-search-ads-360-customers-api-openapi.yml
+  format: yaml
+  label: Google Search Ads 360 Reporting Customers API
+  slug: google-search-ads-360-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-customers-api-openapi.yml
 claim_count: 12
 description: ''
 doc:
@@ -178,7 +184,9 @@ stated_fields:
 summary_line: 12 quoted statements, read from Google Search Ads 360 Reporting's own page on 2026-11-09.
 synthetic: false
 tags:
+- Advertising
 - Campaign Management
+- Google Marketing Platform
 - Conversion
 - Keywords
 - Reporting

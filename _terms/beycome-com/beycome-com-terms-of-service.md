@@ -78,5 +78,5 @@ tags:
 - Fintech
 - Home Selling
 - MLS
-- FlatFee
+- Flat Fee
 ---

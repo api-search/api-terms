@@ -178,5 +178,5 @@ tags:
 - Machine Payments
 - Hyperliquid
 - Wallet Intelligence
-- zero custody
+- Zero Custody
 ---

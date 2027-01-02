@@ -59,7 +59,7 @@ summary_line: 6 quoted statements, read from BlinkHub Korea's own page on 2026-1
 synthetic: false
 tags:
 - Artificial Intelligence
-- PressRelease
+- Press Release
 - Media Distribution
 - SEO
 - Automation

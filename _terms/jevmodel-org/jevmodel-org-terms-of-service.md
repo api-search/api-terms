@@ -76,6 +76,6 @@ synthetic: false
 tags:
 - Company
 - Artificial Intelligence
-- DecisionModel
+- Decision-Model
 - Type Safe
 ---

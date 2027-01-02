@@ -58,7 +58,7 @@ summary_line: 5 quoted statements, read from Amazon CloudShell's own page on 202
 synthetic: false
 tags:
 - Amazon Web Services
-- CloudShell
+- Cloud Shell
 - Terminal
 - CLI
 - Browser-Based

@@ -179,6 +179,6 @@ tags:
 - Proxies
 - CAPTCHA Solving
 - MCP
-- HyperAgent
+- Hyper Agent
 - x402
 ---

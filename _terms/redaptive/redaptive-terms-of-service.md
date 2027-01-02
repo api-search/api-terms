@@ -73,7 +73,7 @@ tags:
 - Company
 - Energy
 - Energy Efficiency
-- Energy as a Service
+- Energy-as-a-Service
 - Sustainability
 - ESG Reporting
 - Metering

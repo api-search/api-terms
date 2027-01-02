@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: football-charts-openapi.yml
+  format: yaml
+  label: Football Charts REST API
+  slug: football-charts-rest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/football-charts/openapi/football-charts-openapi.yml
 claim_count: 9
 description: ''
 doc:
@@ -73,7 +80,7 @@ tags:
 - Standings
 - Fixtures
 - Predictions
-- probability-models
+- Probability Models
 - MonteCarlo
 - MCP
 - Agent-Native

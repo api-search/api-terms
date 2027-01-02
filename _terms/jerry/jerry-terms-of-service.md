@@ -76,7 +76,7 @@ tags:
 - Insurance Broker
 - Automotive
 - Consumer Finance
-- Lending
+- MCP
 - Telematics
 - Mobile App
 - Artificial Intelligence

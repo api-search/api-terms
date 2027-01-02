@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: tripo-ai-openapi-generated.yml
+  format: yaml
+  label: Tripo AI API
+  slug: tripo-ai-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tripo-ai/openapi/_ae-authored/tripo-ai-openapi-generated.yml
 claim_count: 2
 description: ''
 doc:
@@ -59,4 +66,7 @@ tags:
 - Texturing
 - Game Development
 - Creative Tools
+- Artificial Intelligence
+- Generation
+- Mesh
 ---

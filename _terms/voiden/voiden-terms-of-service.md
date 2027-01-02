@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: voiden-openapi-generated.yml
+  format: yaml
+  label: Voiden API
+  slug: voiden-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/voiden/openapi/_ae-authored/voiden-openapi-generated.yml
 claim_count: 5
 description: ''
 doc:

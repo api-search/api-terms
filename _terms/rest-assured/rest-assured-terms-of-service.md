@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: rest-assured-openapi-generated.yml
+  format: yaml
+  label: REST Assured API
+  slug: rest-assured-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rest-assured/openapi/_ae-authored/rest-assured-openapi-generated.yml
 claim_count: 3
 description: ''
 doc:

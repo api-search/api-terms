@@ -94,6 +94,6 @@ synthetic: false
 tags:
 - Company
 - Email Verification
-- BusinessTools
+- Business Tools
 - EU-hosted
 ---

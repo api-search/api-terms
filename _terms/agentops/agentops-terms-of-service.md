@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: agentops-openapi-generated.yml
+  format: yaml
+  label: AgentOps API
+  slug: agentops-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentops/openapi/_ae-authored/agentops-openapi-generated.yml
 claim_count: 4
 description: ''
 doc:

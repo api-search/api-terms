@@ -62,7 +62,7 @@ tags:
 - Browser
 - Agent-Native
 - WebMCP
-- Llms.txt
+- llms.txt
 - Privacy
 - network filtering circumvention
 ---

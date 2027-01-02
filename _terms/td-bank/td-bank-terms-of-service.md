@@ -30,12 +30,6 @@ api_specs:
   slug: notifications-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/td-bank/openapi/td-bank-notifications-api-openapi.yml
-- filename: td-bank-accounts-api-openapi.yml
-  format: yaml
-  label: TD Bank Accounts API
-  slug: td-bank-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/td-bank/openapi/td-bank-accounts-api-openapi.yml
 - filename: td-bank-apps-api-openapi.yml
   format: yaml
   label: TD Bank Apps API
@@ -90,6 +84,12 @@ api_specs:
   slug: td-bank-tokens-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/td-bank/openapi/td-bank-tokens-api-openapi.yml
+- filename: td-bank-accounts-api-openapi.yml
+  format: yaml
+  label: TD Bank Accounts API
+  slug: td-bank-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/td-bank/openapi/td-bank-accounts-api-openapi.yml
 claim_count: 1
 description: ''
 doc:

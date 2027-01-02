@@ -68,7 +68,7 @@ summary_line: 10 quoted statements, read from Actually Asked's own page on 2026-
 synthetic: false
 tags:
 - Artificial Intelligence
-- FAQ
+- Faq
 - Shopify
 - Integration
 - Software-as-a-Service

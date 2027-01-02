@@ -39,7 +39,7 @@ method: harvested
 model: claude-haiku-5-5
 name: Firstrade
 provenance_date: '2026-11-09'
-provider_name: Firstrade
+provider_name: Firstrade Securities Inc.
 provider_slug: firstrade
 slug: firstrade-terms-of-service
 source_date: '2026-11-09'

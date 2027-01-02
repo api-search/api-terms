@@ -139,10 +139,10 @@ summary_line: 9 quoted statements, read from Apibara.tech's own page on 2026-11-
 synthetic: false
 tags:
 - Automotive
-- vehicle-auction-data
+- Vehicle Auction Data
 - Copart
 - IAAI
-- vin-history
+- Vin History
 - Marketplace
 - REST API
 - Vehicle Auctions

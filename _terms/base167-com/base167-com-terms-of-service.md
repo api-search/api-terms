@@ -68,5 +68,5 @@ tags:
 - Gaming
 - Cryptocurrency
 - Tokens
-- DegenGames
+- Degen Games
 ---

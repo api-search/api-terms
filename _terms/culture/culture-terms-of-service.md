@@ -64,7 +64,7 @@ synthetic: false
 tags:
 - Company
 - Consulting
-- OrganizationalCulture
+- Organizational Culture
 - Change Management
 - Leadership
 ---

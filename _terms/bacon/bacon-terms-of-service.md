@@ -70,7 +70,7 @@ stated_fields:
 summary_line: 11 quoted statements, read from Bacon's own page on 2026-11-09.
 synthetic: false
 tags:
-- GigWork
+- Gig Work
 - Staffing
 - On-Demand
 - Marketplace

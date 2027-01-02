@@ -70,5 +70,5 @@ tags:
 - Game
 - Anti-coordination
 - Web
-- AgentHill
+- Agent Hill
 ---

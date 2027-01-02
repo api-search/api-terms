@@ -72,6 +72,6 @@ tags:
 - MCP
 - AI Crawlers
 - Analytics
-- BusinessTools
+- Business Tools
 - SEO
 ---

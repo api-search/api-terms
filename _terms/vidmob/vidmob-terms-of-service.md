@@ -91,7 +91,7 @@ summary_line: 9 quoted statements, read from VidMob's own page on 2026-11-10.
 synthetic: false
 tags:
 - Creative Intelligence
-- creative-data
+- Creative Data
 - Advertising
 - Marketing
 - Media Measurement

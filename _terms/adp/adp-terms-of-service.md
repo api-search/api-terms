@@ -1230,4 +1230,7 @@ tags:
 - Payroll
 - Workforce
 - Employee Benefits
+- Workforce Management
+- Time and Attendance
+- Talent Management
 ---

@@ -69,5 +69,5 @@ tags:
 - Software
 - Scheduling
 - Payroll
-- GuardManagement
+- Guard Management
 ---

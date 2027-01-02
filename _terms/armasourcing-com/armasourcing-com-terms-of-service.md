@@ -169,7 +169,7 @@ synthetic: false
 tags:
 - Virtual Assistant
 - Outsourcing
-- FilipinoTalent
+- Filipino Talent
 - AI-enhanced
 - Contact Center
 ---

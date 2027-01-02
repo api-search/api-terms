@@ -58,7 +58,7 @@ summary_line: 4 quoted statements, read from AiDOOS's own page on 2026-11-09.
 synthetic: false
 tags:
 - Company
-- VirtualDelivery
+- Virtual Delivery
 - Outsourcing
 - Enterprise
 - Platform

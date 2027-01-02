@@ -66,6 +66,12 @@ api_specs:
   slug: convoy-event-types-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/convoy/openapi/convoy-event-types-api-openapi.yml
+- filename: convoy-projects-api-openapi.yml
+  format: yaml
+  label: Convoy Projects API
+  slug: convoy-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/convoy/openapi/convoy-projects-api-openapi.yml
 claim_count: 1
 description: ''
 doc:

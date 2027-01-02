@@ -161,8 +161,8 @@ tags:
 - Sports
 - Sports Betting
 - Betting Odds
-- bookmaker-odds
-- live-odds
+- Bookmaker Odds
+- Live Odds
 - Sportsbook
 - Racing
 - REST
@@ -171,7 +171,7 @@ tags:
 - OpenAPI
 - MCP
 - Agent-Native
-- Llms.txt
+- llms.txt
 - SDK
 - Postman
 ---

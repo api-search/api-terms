@@ -110,6 +110,6 @@ summary_line: 3 quoted statements, read from Astraluno's own page on 2026-11-09.
 synthetic: false
 tags:
 - Astrology
-- BirthChart
+- Birth Chart
 - Horoscope
 ---

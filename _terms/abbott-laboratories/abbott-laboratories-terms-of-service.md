@@ -68,4 +68,8 @@ tags:
 - Digital Health
 - Life Sciences
 - Fortune 500
+- Cardiac
+- Cardiovascular
+- Patient Monitoring
+- Remote Care
 ---

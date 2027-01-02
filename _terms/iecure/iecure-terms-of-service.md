@@ -80,5 +80,5 @@ tags:
 - Clinical Trials
 - Life Sciences
 - Pharmaceuticals
-- content-api
+- Content API
 ---

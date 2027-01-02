@@ -105,7 +105,7 @@ tags:
 - Test Cases
 - QA
 - Testing
-- TestOps
+- Test Ops
 - Test Results
 - Defects
 - Quality Assurance

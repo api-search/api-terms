@@ -67,7 +67,7 @@ synthetic: false
 tags:
 - ASO
 - macOS
-- KeywordTracking
+- Keyword Tracking
 - AI Integration
 - Analytics
 ---

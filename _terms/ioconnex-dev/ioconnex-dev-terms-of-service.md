@@ -121,5 +121,5 @@ tags:
 - MCP
 - Search
 - Document Conversion
-- Price-Tracking
+- Price Tracking
 ---

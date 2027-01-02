@@ -73,5 +73,5 @@ tags:
 - AI Agents
 - Workflow Automation
 - Enterprise Software
-- ProcureTech
+- Procure Tech
 ---

@@ -69,6 +69,6 @@ tags:
 - Company
 - Immigration
 - Visa
-- GreenCard
+- Green Card
 - Platform
 ---

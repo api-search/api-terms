@@ -84,7 +84,7 @@ summary_line: 5 quoted statements, read from DealScore's own page on 2026-11-09.
 synthetic: false
 tags:
 - Company
-- UsedCar
+- Used Car
 - Artificial Intelligence
 - Pricing
 - MCP

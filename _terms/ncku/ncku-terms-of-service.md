@@ -1,4 +1,101 @@
 ---
+api_specs:
+- filename: ncku-activities-api-openapi.yml
+  format: yaml
+  label: National Cheng Kung University Activities API
+  slug: ncku-activities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ncku/openapi/ncku-activities-api-openapi.yml
+- filename: ncku-client-prefixes-api-openapi.yml
+  format: yaml
+  label: National Cheng Kung University Client Prefixes API
+  slug: ncku-client-prefixes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ncku/openapi/ncku-client-prefixes-api-openapi.yml
+- filename: ncku-clients-api-openapi.yml
+  format: yaml
+  label: National Cheng Kung University Clients API
+  slug: ncku-clients-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ncku/openapi/ncku-clients-api-openapi.yml
+- filename: ncku-credentials-api-openapi.yml
+  format: yaml
+  label: National Cheng Kung University Credentials API
+  slug: ncku-credentials-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ncku/openapi/ncku-credentials-api-openapi.yml
+- filename: ncku-doi-api-openapi.yml
+  format: yaml
+  label: National Cheng Kung University Doi API
+  slug: ncku-doi-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ncku/openapi/ncku-doi-api-openapi.yml
+- filename: ncku-dois-api-openapi.yml
+  format: yaml
+  label: National Cheng Kung University Dois API
+  slug: ncku-dois-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ncku/openapi/ncku-dois-api-openapi.yml
+- filename: ncku-events-api-openapi.yml
+  format: yaml
+  label: National Cheng Kung University Events API
+  slug: ncku-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ncku/openapi/ncku-events-api-openapi.yml
+- filename: ncku-heartbeat-api-openapi.yml
+  format: yaml
+  label: National Cheng Kung University Heartbeat API
+  slug: ncku-heartbeat-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ncku/openapi/ncku-heartbeat-api-openapi.yml
+- filename: ncku-media-api-openapi.yml
+  format: yaml
+  label: National Cheng Kung University Media API
+  slug: ncku-media-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ncku/openapi/ncku-media-api-openapi.yml
+- filename: ncku-metadata-api-openapi.yml
+  format: yaml
+  label: National Cheng Kung University Metadata API
+  slug: ncku-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ncku/openapi/ncku-metadata-api-openapi.yml
+- filename: ncku-prefixes-api-openapi.yml
+  format: yaml
+  label: National Cheng Kung University Prefixes API
+  slug: ncku-prefixes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ncku/openapi/ncku-prefixes-api-openapi.yml
+- filename: ncku-provider-prefixes-api-openapi.yml
+  format: yaml
+  label: National Cheng Kung University Provider Prefixes API
+  slug: ncku-provider-prefixes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ncku/openapi/ncku-provider-prefixes-api-openapi.yml
+- filename: ncku-providers-api-openapi.yml
+  format: yaml
+  label: National Cheng Kung University Providers API
+  slug: ncku-providers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ncku/openapi/ncku-providers-api-openapi.yml
+- filename: ncku-reports-api-openapi.yml
+  format: yaml
+  label: National Cheng Kung University Reports API
+  slug: ncku-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ncku/openapi/ncku-reports-api-openapi.yml
+- filename: ncku-repositories-api-openapi.yml
+  format: yaml
+  label: National Cheng Kung University Repositories API
+  slug: ncku-repositories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ncku/openapi/ncku-repositories-api-openapi.yml
+- filename: ncku-usage-tracker-api-openapi.yml
+  format: yaml
+  label: National Cheng Kung University Usage Tracker API
+  slug: ncku-usage-tracker-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ncku/openapi/ncku-usage-tracker-api-openapi.yml
 claim_count: 8
 description: ''
 doc:

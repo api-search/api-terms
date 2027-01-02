@@ -84,5 +84,5 @@ tags:
 - Philippines
 - Eastspring
 - Responsible AI
-- Llms.txt
+- llms.txt
 ---

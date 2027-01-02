@@ -64,7 +64,7 @@ stated_fields:
 summary_line: 8 quoted statements, read from Kanmon's own page on 2026-11-09.
 synthetic: false
 tags:
-- Embedded financing
+- Embedded Financing
 - Working Capital
 - API Integration
 - Business Loans

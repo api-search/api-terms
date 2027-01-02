@@ -72,5 +72,5 @@ tags:
 - Agentic Commerce
 - MCP
 - Artificial Intelligence
-- LicensedTrade
+- Licensed Trade
 ---

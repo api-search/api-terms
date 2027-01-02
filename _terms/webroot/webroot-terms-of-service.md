@@ -70,5 +70,5 @@ tags:
 - Security
 - Antivirus
 - DNS Protection
-- OpenText
+- Open Text
 ---

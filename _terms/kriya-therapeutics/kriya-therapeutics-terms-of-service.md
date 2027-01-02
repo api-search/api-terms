@@ -70,5 +70,5 @@ tags:
 - Life Sciences
 - Clinical Trials
 - Biomanufacturing
-- content-api
+- Content API
 ---

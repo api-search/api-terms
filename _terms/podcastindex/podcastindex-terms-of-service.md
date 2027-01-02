@@ -110,7 +110,7 @@ method: harvested
 model: claude-haiku-5-5
 name: PodcastIndex
 provenance_date: '2026-11-10'
-provider_name: PodcastIndex
+provider_name: Podcast Index LLC
 provider_slug: podcastindex
 slug: podcastindex-terms-of-service
 source_date: '2026-11-10'
@@ -141,4 +141,6 @@ tags:
 - Podcast Index
 - Discovery
 - Open Data
+- OpenAPI
+- Free
 ---

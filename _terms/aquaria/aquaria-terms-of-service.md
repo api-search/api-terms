@@ -60,9 +60,9 @@ summary_line: 6 quoted statements, read from Aquaria's own page on 2026-11-09.
 synthetic: false
 tags:
 - Company
-- WaterTech
+- Water Tech
 - Sustainability
-- AtmosphericWater
+- Atmospheric Water
 - Cleantech
-- HomeTech
+- Home Tech
 ---

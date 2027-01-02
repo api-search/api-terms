@@ -1,11 +1,4 @@
 ---
-api_specs:
-- filename: bloomberg-reference-data-api-openapi.yml
-  format: yaml
-  label: Bloomberg BLPAPI Core
-  slug: bloomberg-blpapi-core
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bloomberg/openapi/bloomberg-reference-data-api-openapi.yml
 claim_count: 10
 description: ''
 doc:
@@ -86,4 +79,8 @@ tags:
 - Transaction Cost Analysis
 - Financial Data
 - Terminal
+- BQL
+- Query Language
+- Data Query
+- Bloomberg
 ---

@@ -72,8 +72,8 @@ summary_line: 8 quoted statements, read from openkrill-app's own page on 2026-11
 synthetic: false
 tags:
 - Company
-- MarineBiology
+- Marine Biology
 - Data Analytics
-- EnvironmentalResearch
+- Environmental Research
 - Open Data
 ---

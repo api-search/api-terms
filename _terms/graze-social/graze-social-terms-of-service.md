@@ -68,7 +68,7 @@ summary_line: 10 quoted statements, read from Graze Social's own page on 2026-11
 synthetic: false
 tags:
 - Social
-- FeedBuilder
+- Feed Builder
 - Bluesky
 - Software-as-a-Service
 ---

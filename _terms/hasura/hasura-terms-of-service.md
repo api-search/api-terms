@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: hasura-asyncapi.yml
-  format: yaml
-  label: Hasura GraphQL API
-  slug: hasura-graphql-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/hasura/asyncapi/hasura-asyncapi.yml
 - filename: hasura-healthz-api-openapi.yml
   format: yaml
   label: Hasura Healthz API
@@ -149,4 +143,5 @@ tags:
 - Data Access
 - GraphQL
 - Real-Time
+- Artificial Intelligence
 ---

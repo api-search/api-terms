@@ -72,7 +72,7 @@ synthetic: false
 tags:
 - Database
 - Analytics
-- gpu-acceleration
+- Gpu Acceleration
 - Real-Time Analytics
 - Vector Search
 - Graph Analytics

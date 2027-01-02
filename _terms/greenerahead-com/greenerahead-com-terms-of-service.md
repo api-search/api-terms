@@ -73,5 +73,5 @@ tags:
 - ESG
 - Sustainability
 - Carbon Accounting
-- ClimateStrategy
+- Climate Strategy
 ---

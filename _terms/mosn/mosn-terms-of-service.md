@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: mosn-openapi-generated.yml
+  format: yaml
+  label: MOSN API
+  slug: mosn-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mosn/openapi/_ae-authored/mosn-openapi-generated.yml
 claim_count: 3
 description: ''
 doc:

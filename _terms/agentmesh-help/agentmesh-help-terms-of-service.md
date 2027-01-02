@@ -107,6 +107,6 @@ tags:
 - Artificial Intelligence
 - Marketplace
 - Agents
-- OpenRace
+- Open Race
 - REST
 ---

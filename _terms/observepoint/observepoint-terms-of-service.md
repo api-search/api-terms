@@ -458,9 +458,9 @@ summary_line: 9 quoted statements, read from ObservePoint's own page on 2026-11-
 synthetic: false
 tags:
 - Company
-- web-governance
+- Web Governance
 - Tag Management
-- analytics-validation
+- Analytics Validation
 - Privacy Compliance
 - Consent Management
 - Web Accessibility

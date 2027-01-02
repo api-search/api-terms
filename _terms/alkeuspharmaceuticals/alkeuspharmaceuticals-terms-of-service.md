@@ -73,5 +73,5 @@ tags:
 - Pharmaceuticals
 - Retinal Disease
 - Clinical Trials
-- VisionHealth
+- Vision Health
 ---

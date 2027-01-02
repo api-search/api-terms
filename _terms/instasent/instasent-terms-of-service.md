@@ -78,12 +78,6 @@ api_specs:
   slug: instasent-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/instasent/openapi/instasent-oauth-api-openapi.yml
-- filename: instasent-price-api-openapi.yml
-  format: yaml
-  label: Instasent Price API
-  slug: instasent-price-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/instasent/openapi/instasent-price-api-openapi.yml
 - filename: instasent-project-api-openapi.yml
   format: yaml
   label: Instasent Project API
@@ -92,7 +86,7 @@ api_specs:
   url: https://artifacts.apis.io/instasent/openapi/instasent-project-api-openapi.yml
 - filename: instasent-rcs-sender-api-openapi.yml
   format: yaml
-  label: Instasent Rcs Sender API
+  label: Instasent RCS Sender API
   slug: instasent-rcs-sender-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/instasent/openapi/instasent-rcs-sender-api-openapi.yml
@@ -114,15 +108,9 @@ api_specs:
   slug: instasent-segment-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/instasent/openapi/instasent-segment-api-openapi.yml
-- filename: instasent-sms-api-openapi.yml
-  format: yaml
-  label: Instasent Sms API
-  slug: instasent-sms-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/instasent/openapi/instasent-sms-api-openapi.yml
 - filename: instasent-sms-sender-api-openapi.yml
   format: yaml
-  label: Instasent Sms Sender API
+  label: Instasent SMS Sender API
   slug: instasent-sms-sender-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/instasent/openapi/instasent-sms-sender-api-openapi.yml
@@ -144,7 +132,37 @@ api_specs:
   slug: instasent-third-party-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/instasent/openapi/instasent-third-party-api-openapi.yml
-claim_count: 9
+- filename: instasent-media-api-openapi.yml
+  format: yaml
+  label: Instasent Media API
+  slug: instasent-media-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/instasent/openapi/instasent-media-api-openapi.yml
+- filename: instasent-price-api-openapi.yml
+  format: yaml
+  label: Instasent Price API
+  slug: instasent-price-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/instasent/openapi/instasent-price-api-openapi.yml
+- filename: instasent-rcs-api-openapi.yml
+  format: yaml
+  label: Instasent Rcs API
+  slug: instasent-rcs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/instasent/openapi/instasent-rcs-api-openapi.yml
+- filename: instasent-sms-api-openapi.yml
+  format: yaml
+  label: Instasent SMS API
+  slug: instasent-sms-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/instasent/openapi/instasent-sms-api-openapi.yml
+- filename: instasent-webhook-api-openapi.yml
+  format: yaml
+  label: Instasent Webhook API
+  slug: instasent-webhook-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/instasent/openapi/instasent-webhook-api-openapi.yml
+claim_count: 8
 description: ''
 doc:
   attribution:
@@ -163,9 +181,6 @@ doc:
     text: Any dispute arising from the interpretation or execution of these Conditions shall be interpreted under Spanish law.
   liability_cap:
     text: INSTASENT shall be liable for all damages and losses caused to Clients directly as a result of INSTASENT's negligence, and no liability can be claimed in any other cases.
-  permitted_use:
-  - summary: Mobile marketing services on the platform
-    text: managing databases and sending marketing campaigns through various channels such as SMS, RCS, WhatsApp, or other channels available on the platform
   prohibited_use:
   - summary: Spam, fraudulent or unlawful messages
     text: it is expressly forbidden to use the platform for sending spam, fraudulent messages, or those that violate current legislation
@@ -194,12 +209,11 @@ source_filename: instasent-terms-of-service.yml
 source_heading: Terms of Service
 source_page: https://www.instasent.com/en/legal/terms/
 source_url: ''
-source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nterms_of_service: 0.1.0\nprovider: Instasent\naid: instasent\nurl: https://www.instasent.com/en/legal/terms/\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\neffective_date: 'Last updated: August 1, 2026'\npermitted_use:\n- summary: Mobile marketing services on the platform\n  text: managing databases and sending marketing campaigns through various channels such as SMS, RCS, WhatsApp,\n    or other channels available on the platform\nprohibited_use:\n- summary: Spam, fraudulent or unlawful messages\n  text: it is expressly forbidden to use the platform for sending spam, fraudulent messages, or those that violate\n    current legislation\n- summary: Unauthorized\
-  \ databases and identity spoofing\n  text: Using third-party databases without the explicit authorization of their owners\ncaching:\n  stance: unstated\n  max_duration: null\n  text: null\nredistribution:\n  stance: prohibited\n  text: reproduction, communication, disclosure, and distribution are prohibited unless prior authorization is obtained\nattribution:\n  required: null\n  text: null\ngoverning_law:\n  jurisdiction: Spain\n  text: Any dispute arising from the interpretation or execution of these Conditions shall be interpreted under\n    Spanish law.\nliability_cap:\n  text: INSTASENT shall be liable for all damages and losses caused to Clients directly as a result of INSTASENT's\n    negligence, and no liability can be claimed in any other cases.\ntermination_notice:\n  period: thirty (30) calendar days\n  text: with at least thirty (30) calendar days' written notice before the desired termination date, either via\n    email, certified letter, or burofax\nchange_notice:\n  period:\
-  \ fifteen (15) calendar days\n  text: with an obligation to notify such changes at least fifteen (15) calendar days prior to the start of any\n    billing period\nrate_or_usage_limits_referenced:\n  text: INSTASENT reserves the right to automatically disable any contracted Toll-Free Number that, in INSTASENT's\n    discretion, does not register significant usage during a period of two (2) consecutive months\n"
+source_yaml: "terms_of_service: 0.1.0\nprovider: Instasent\naid: instasent\nurl: https://www.instasent.com/en/legal/terms/\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\neffective_date: 'Last updated: August 1, 2026'\npermitted_use: []\nprohibited_use:\n- summary: Spam, fraudulent or unlawful messages\n  text: it is expressly forbidden to use the platform for sending spam, fraudulent messages, or those that violate\n    current legislation\n- summary: Unauthorized databases and identity spoofing\n  text: Using third-party databases without the explicit authorization of their owners\ncaching:\n  stance: unstated\n  max_duration: null\n  text: null\nredistribution:\n  stance: prohibited\n  text: reproduction, communication, disclosure, and distribution are prohibited unless prior authorization is obtained\nattribution:\n  required: null\n  text: null\n\
+  governing_law:\n  jurisdiction: Spain\n  text: Any dispute arising from the interpretation or execution of these Conditions shall be interpreted under\n    Spanish law.\nliability_cap:\n  text: INSTASENT shall be liable for all damages and losses caused to Clients directly as a result of INSTASENT's\n    negligence, and no liability can be claimed in any other cases.\ntermination_notice:\n  period: thirty (30) calendar days\n  text: with at least thirty (30) calendar days' written notice before the desired termination date, either via\n    email, certified letter, or burofax\nchange_notice:\n  period: fifteen (15) calendar days\n  text: with an obligation to notify such changes at least fifteen (15) calendar days prior to the start of any\n    billing period\nrate_or_usage_limits_referenced:\n  text: INSTASENT reserves the right to automatically disable any contracted Toll-Free Number that, in INSTASENT's\n    discretion, does not register significant usage during a period of two (2) consecutive\
+  \ months\n"
 source_yaml_url: https://artifacts.apis.io/instasent/terms/instasent-terms-of-service.yml
 stated_fields:
-- permitted_use
 - prohibited_use
 - redistribution
 - governing_law
@@ -207,14 +221,16 @@ stated_fields:
 - termination_notice
 - change_notice
 - rate_or_usage_limits_referenced
-summary_line: 9 quoted statements, read from Instasent's own page on 2026-11-09.
+summary_line: 8 quoted statements, read from Instasent's own page on 2026-11-09.
 synthetic: false
 tags:
 - Company
 - Messaging
 - SMS
 - RCS
-- WhatsApp
 - Artificial Intelligence
 - Marketing
+- MCP
+- AI Agents
+- Customer Data Platform
 ---

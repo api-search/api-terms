@@ -63,7 +63,7 @@ synthetic: false
 tags:
 - Company
 - People Counting
-- PrivacyFirst
+- Privacy First
 - IoT
 - Analytics
 ---

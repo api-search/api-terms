@@ -45,7 +45,7 @@ method: harvested
 model: claude-haiku-5-5
 name: Clipboard Health
 provenance_date: '2026-11-09'
-provider_name: Clipboard Health
+provider_name: Clipboard
 provider_slug: clipboard-health
 slug: clipboard-health-terms-of-service
 source_date: '2026-11-09'

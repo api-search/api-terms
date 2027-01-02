@@ -58,7 +58,7 @@ tags:
 - Financial Crime
 - Risk Management
 - AML
-- RiskOps
+- Risk Ops
 - Machine Learning
 - Payments
 - Transaction Monitoring

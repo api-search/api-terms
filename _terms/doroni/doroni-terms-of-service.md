@@ -61,8 +61,8 @@ summary_line: 6 quoted statements, read from Doroni's own page on 2026-11-09.
 synthetic: false
 tags:
 - Company
-- AirMobility
+- Air Mobility
 - eVTOL
-- FlyingCars
+- Flying Cars
 - Aerospace
 ---

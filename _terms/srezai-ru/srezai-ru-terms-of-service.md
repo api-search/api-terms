@@ -50,7 +50,7 @@ method: harvested
 model: claude-haiku-5-5
 name: srezai-ru
 provenance_date: '2026-11-10'
-provider_name: srezai-ru
+provider_name: срезAI
 provider_slug: srezai-ru
 slug: srezai-ru-terms-of-service
 source_date: '2026-11-10'
@@ -76,4 +76,8 @@ tags:
 - Search
 - Artificial Intelligence
 - Russia
+- MCP
+- Web Search
+- RAG
+- Web Scraping
 ---

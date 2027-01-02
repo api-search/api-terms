@@ -92,6 +92,6 @@ synthetic: false
 tags:
 - Company
 - Artificial Intelligence
-- Human-in-the-Loop
+- Human-in-the-loop
 - Automation
 ---

@@ -80,5 +80,5 @@ tags:
 - Company
 - Artificial Intelligence
 - SEO
-- SearchVisibility
+- Search Visibility
 ---

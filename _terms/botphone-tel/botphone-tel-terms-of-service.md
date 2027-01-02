@@ -1,4 +1,71 @@
 ---
+api_specs:
+- filename: botphone-tel-account-api-openapi.yml
+  format: yaml
+  label: BotPhone Account API
+  slug: botphone-tel-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/botphone-tel/openapi/botphone-tel-account-api-openapi.yml
+- filename: botphone-tel-admin-api-openapi.yml
+  format: yaml
+  label: BotPhone Admin API
+  slug: botphone-tel-admin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/botphone-tel/openapi/botphone-tel-admin-api-openapi.yml
+- filename: botphone-tel-auth-api-openapi.yml
+  format: yaml
+  label: BotPhone Auth API
+  slug: botphone-tel-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/botphone-tel/openapi/botphone-tel-auth-api-openapi.yml
+- filename: botphone-tel-console-api-openapi.yml
+  format: yaml
+  label: BotPhone Console API
+  slug: botphone-tel-console-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/botphone-tel/openapi/botphone-tel-console-api-openapi.yml
+- filename: botphone-tel-discovery-api-openapi.yml
+  format: yaml
+  label: BotPhone Discovery API
+  slug: botphone-tel-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/botphone-tel/openapi/botphone-tel-discovery-api-openapi.yml
+- filename: botphone-tel-health-api-openapi.yml
+  format: yaml
+  label: BotPhone Health API
+  slug: botphone-tel-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/botphone-tel/openapi/botphone-tel-health-api-openapi.yml
+- filename: botphone-tel-metrics-api-openapi.yml
+  format: yaml
+  label: BotPhone Metrics API
+  slug: botphone-tel-metrics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/botphone-tel/openapi/botphone-tel-metrics-api-openapi.yml
+- filename: botphone-tel-numbers-api-openapi.yml
+  format: yaml
+  label: BotPhone Numbers API
+  slug: botphone-tel-numbers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/botphone-tel/openapi/botphone-tel-numbers-api-openapi.yml
+- filename: botphone-tel-ready-api-openapi.yml
+  format: yaml
+  label: BotPhone Ready API
+  slug: botphone-tel-ready-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/botphone-tel/openapi/botphone-tel-ready-api-openapi.yml
+- filename: botphone-tel-texts-api-openapi.yml
+  format: yaml
+  label: BotPhone Texts API
+  slug: botphone-tel-texts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/botphone-tel/openapi/botphone-tel-texts-api-openapi.yml
+- filename: botphone-tel-webhooks-api-openapi.yml
+  format: yaml
+  label: BotPhone Webhooks API
+  slug: botphone-tel-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/botphone-tel/openapi/botphone-tel-webhooks-api-openapi.yml
 claim_count: 8
 description: ''
 doc:
@@ -66,7 +133,7 @@ synthetic: false
 tags:
 - Artificial Intelligence
 - Telephony
-- Receptionist
-- Software-as-a-Service
-- BotPhone
+- MCP
+- Voice Agents
+- Phone Calls
 ---

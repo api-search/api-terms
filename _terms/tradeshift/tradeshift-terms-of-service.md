@@ -303,9 +303,9 @@ tags:
 - Invoicing
 - UBL
 - Peppol
-- e-invoicing-compliance
+- E-invoicing-compliance
 - Supplier Network
-- business-documents
+- Business Documents
 - Fintech
 - MCP
 - Agent-Native

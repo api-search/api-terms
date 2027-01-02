@@ -78,7 +78,7 @@ stated_fields:
 summary_line: 12 quoted statements, read from AgentDrive's own page on 2026-11-09.
 synthetic: false
 tags:
-- AgentDrive
+- Agent Drive
 - Artificial Intelligence
 - Multi-Agent
 - Workspace

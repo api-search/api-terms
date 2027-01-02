@@ -60,6 +60,12 @@ api_specs:
   slug: exchangerate-api-latest-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/exchangerate-api/openapi/exchangerate-api-latest-api-openapi.yml
+- filename: exchangerate-api-exchange-rates-api-openapi.yml
+  format: yaml
+  label: ExchangeRate-API Exchange Rates API
+  slug: exchangerate-api-exchange-rates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/exchangerate-api/openapi/exchangerate-api-exchange-rates-api-openapi.yml
 claim_count: 13
 description: ''
 doc:
@@ -136,4 +142,8 @@ tags:
 - Financial Data
 - Currency Conversion
 - Public APIs
+- Forex Data
+- E-Commerce
+- Dashboards
+- Spreadsheets
 ---

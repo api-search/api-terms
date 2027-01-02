@@ -85,7 +85,7 @@ stated_fields:
 summary_line: 9 quoted statements, read from Microsoft Bicep's own page on 2026-11-10.
 synthetic: false
 tags:
-- ArmTemplates
+- ARM Templates
 - Microsoft Azure
 - Cloud
 - Deployment

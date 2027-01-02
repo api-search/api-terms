@@ -70,7 +70,7 @@ synthetic: false
 tags:
 - Company
 - Research
-- LandPolicy
+- Land Policy
 - Non-Profit
 - Education
 ---

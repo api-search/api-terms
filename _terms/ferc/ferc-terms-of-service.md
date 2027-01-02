@@ -111,6 +111,6 @@ tags:
 - Government
 - Open Data
 - Wholesale Power Markets
-- Hydropower
+- Hydro Power
 - Oil Pipelines
 ---

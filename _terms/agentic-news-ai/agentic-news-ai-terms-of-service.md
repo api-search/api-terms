@@ -117,6 +117,6 @@ tags:
 - Artificial Intelligence
 - News
 - Aggregation
-- DailyBriefings
+- Daily Briefings
 - AI Agents
 ---

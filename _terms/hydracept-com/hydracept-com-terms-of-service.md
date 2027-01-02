@@ -76,7 +76,7 @@ synthetic: false
 tags:
 - Company
 - Artificial Intelligence
-- ExternalCapabilities
-- DurableJobs
+- External Capabilities
+- Durable Jobs
 - Billing
 ---

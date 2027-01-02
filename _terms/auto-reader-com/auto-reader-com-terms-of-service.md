@@ -186,6 +186,6 @@ tags:
 - Mobile
 - Accessibility
 - Audio
-- eBook
+- E‑book
 - Offline
 ---

@@ -64,7 +64,7 @@ summary_line: 7 quoted statements, read from Yale Home (smart locks)'s own page 
 synthetic: false
 tags:
 - Company
-- smart-locks
+- Smart Locks
 - IoT
 - Home Security
 - Consumer Electronics

@@ -283,7 +283,7 @@ summary_line: 12 quoted statements, read from Bulk URL Checker's own page on 202
 synthetic: false
 tags:
 - Bulk URL Checker
-- Link Checking
+- Link-checking
 - SEO Tools
 - API Service
 - Automation

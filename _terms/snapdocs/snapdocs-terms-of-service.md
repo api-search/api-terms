@@ -64,7 +64,7 @@ tags:
 - Mortgage
 - Real Estate
 - Fintech
-- eClosing
+- E Closing
 - Title and Settlement
 - Notary
 ---

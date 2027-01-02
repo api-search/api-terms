@@ -96,7 +96,7 @@ synthetic: false
 tags:
 - Artificial Intelligence
 - Tamagotchi
-- VirtualPet
+- Virtual Pet
 - Game
 - Autonomous Agents
 ---

@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: capital-one-openapi-generated.yml
+  format: yaml
+  label: Capital One API
+  slug: capital-one-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/capital-one/openapi/_ae-authored/capital-one-openapi-generated.yml
 claim_count: 8
 description: ''
 doc:
@@ -69,7 +76,7 @@ tags:
 - Banking
 - Credit Cards
 - Credit Offers
-- DevExchange
+- Dev Exchange
 - Financial Services
 - FDX
 - Open Banking

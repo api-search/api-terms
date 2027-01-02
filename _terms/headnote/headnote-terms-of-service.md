@@ -70,7 +70,7 @@ tags:
 - Payments
 - Accounts Receivable
 - Law Firms
-- eCheck
+- E Check
 - ACH
 - Credit Card Payments
 - Trust Accounting

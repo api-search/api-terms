@@ -77,5 +77,5 @@ tags:
 - Video
 - Streaming
 - Entertainment
-- AI-Generated
+- AI-generated
 ---

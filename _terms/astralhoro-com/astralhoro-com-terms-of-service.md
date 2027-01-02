@@ -68,7 +68,7 @@ synthetic: false
 tags:
 - Astrology
 - Horoscope
-- BirthChart
+- Birth Chart
 - Tarot
 - Web Service
 ---

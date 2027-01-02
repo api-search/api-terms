@@ -77,5 +77,5 @@ tags:
 - Artificial Intelligence
 - Identity
 - Security
-- HumanAuthority
+- Human Authority
 ---

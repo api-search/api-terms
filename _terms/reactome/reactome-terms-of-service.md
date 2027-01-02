@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: reactome-database-api-openapi.yml
-  format: yaml
-  label: Reactome Database API
-  slug: reactome-database-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/reactome/openapi/reactome-database-api-openapi.yml
 - filename: reactome-discover-api-openapi.yml
   format: yaml
   label: Reactome Discover API
@@ -66,12 +60,6 @@ api_specs:
   slug: reactome-interactors-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/reactome/openapi/reactome-interactors-api-openapi.yml
-- filename: reactome-mapping-api-openapi.yml
-  format: yaml
-  label: Reactome Mapping API
-  slug: reactome-mapping-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/reactome/openapi/reactome-mapping-api-openapi.yml
 - filename: reactome-orthology-api-openapi.yml
   format: yaml
   label: Reactome Orthology API
@@ -126,18 +114,54 @@ api_specs:
   slug: reactome-search-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/reactome/openapi/reactome-search-api-openapi.yml
-- filename: reactome-species-api-openapi.yml
-  format: yaml
-  label: Reactome Species API
-  slug: reactome-species-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/reactome/openapi/reactome-species-api-openapi.yml
 - filename: reactome-token-api-openapi.yml
   format: yaml
   label: Reactome Token API
   slug: reactome-token-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/reactome/openapi/reactome-token-api-openapi.yml
+- filename: reactome-contact-controller-api-openapi.yml
+  format: yaml
+  label: Reactome Contact Controller API
+  slug: reactome-contact-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reactome/openapi/reactome-contact-controller-api-openapi.yml
+- filename: reactome-content-api-openapi.yml
+  format: yaml
+  label: Reactome Content API
+  slug: reactome-content-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reactome/openapi/reactome-content-api-openapi.yml
+- filename: reactome-expression-api-openapi.yml
+  format: yaml
+  label: Reactome Expression API
+  slug: reactome-expression-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reactome/openapi/reactome-expression-api-openapi.yml
+- filename: reactome-content-service-api-openapi.yml
+  format: yaml
+  label: Reactome Content Service API
+  slug: reactome-content-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reactome/openapi/reactome-content-service-api-openapi.yml
+- filename: reactome-database-api-openapi.yml
+  format: yaml
+  label: Reactome Database API
+  slug: reactome-database-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reactome/openapi/reactome-database-api-openapi.yml
+- filename: reactome-mapping-api-openapi.yml
+  format: yaml
+  label: Reactome Mapping API
+  slug: reactome-mapping-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reactome/openapi/reactome-mapping-api-openapi.yml
+- filename: reactome-species-api-openapi.yml
+  format: yaml
+  label: Reactome Species API
+  slug: reactome-species-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reactome/openapi/reactome-species-api-openapi.yml
 claim_count: 5
 description: ''
 doc:

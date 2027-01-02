@@ -69,7 +69,7 @@ stated_fields:
 summary_line: 11 quoted statements, read from Cognotalearnopssoftware's own page on 2026-11-09.
 synthetic: false
 tags:
-- LearnOps
+- Learn Ops
 - Learning Operations
 - Talent Development
 - HR Software

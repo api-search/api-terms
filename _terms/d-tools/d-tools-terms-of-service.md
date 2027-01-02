@@ -234,14 +234,14 @@ stated_fields:
 summary_line: 12 quoted statements, read from D-Tools's own page on 2026-11-09.
 synthetic: false
 tags:
-- av-integration
+- AV Integration
 - Systems Integration
 - Project Management
 - Estimation
 - Quoting
 - Field Service Management
 - Construction Technology
-- low-voltage
+- Low Voltage
 - Product Catalog
 - ERP Integration
 - Vertical SaaS

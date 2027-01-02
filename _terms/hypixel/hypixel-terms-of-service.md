@@ -98,7 +98,7 @@ tags:
 - Minecraft
 - Player Stats
 - Leaderboards
-- SkyBlock
+- Sky Block
 - Public APIs
 - Video Games
 ---

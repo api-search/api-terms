@@ -70,6 +70,6 @@ tags:
 - StaticIP
 - Networking
 - Cloud
-- WireGuard
+- Wire Guard
 - Outbound
 ---

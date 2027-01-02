@@ -68,7 +68,7 @@ synthetic: false
 tags:
 - Company
 - Spirits
-- CraftBourbon
+- Craft Bourbon
 - Sustainability
 - Premium
 ---

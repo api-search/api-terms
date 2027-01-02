@@ -104,7 +104,7 @@ tags:
 - Dropbox
 - Google Workspace
 - Microsoft 365
-- OpenText
+- Open Text
 - SaaS Backup
 - Salesforce
 ---

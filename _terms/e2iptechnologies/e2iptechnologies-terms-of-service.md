@@ -52,7 +52,7 @@ summary_line: 1 quoted statement, read from E2iptechnologies's own page on 2026-
 synthetic: false
 tags:
 - Company
-- SmartSurfaces
+- Smart Surfaces
 - IoT
 - Interactive Displays
 ---

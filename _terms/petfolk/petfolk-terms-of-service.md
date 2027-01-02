@@ -70,7 +70,7 @@ summary_line: 11 quoted statements, read from Petfolk's own page on 2026-11-10.
 synthetic: false
 tags:
 - Veterinary
-- veterinary-care
+- Veterinary Care
 - Animal Health
 - Pet Care
 - Pet Health

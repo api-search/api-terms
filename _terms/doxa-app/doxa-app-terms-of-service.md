@@ -73,6 +73,6 @@ tags:
 - Faith
 - Community
 - Mobile App
-- BibleResources
+- Bible Resources
 - Prophetic
 ---

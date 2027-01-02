@@ -161,7 +161,7 @@ tags:
 - Continuous Threat Exposure Management
 - Penetration Testing
 - Threat Intelligence
-- mitre-attack
+- Mitre Attack
 - Detection Engineering
 - Security Operations
 ---

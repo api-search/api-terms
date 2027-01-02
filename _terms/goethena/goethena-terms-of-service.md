@@ -64,7 +64,7 @@ method: harvested
 model: claude-haiku-5-5
 name: Goethena
 provenance_date: '2026-11-09'
-provider_name: Goethena
+provider_name: Ethena
 provider_slug: goethena
 slug: goethena-terms-of-service
 source_date: '2026-11-09'

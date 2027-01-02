@@ -428,5 +428,5 @@ tags:
 - Platform
 - Enterprise
 - Governance
-- SoftwareFactory
+- Software Factory
 ---

@@ -68,7 +68,7 @@ tags:
 - Flights
 - Hotels
 - Holiday Packages
-- TravelTech
+- Travel Tech
 - E-Commerce
 - Europe
 ---

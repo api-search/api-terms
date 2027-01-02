@@ -205,5 +205,5 @@ tags:
 - Medical Billing
 - Patient Engagement
 - Kareo
-- PatientPop
+- Patient Pop
 ---

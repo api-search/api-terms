@@ -68,7 +68,7 @@ synthetic: false
 tags:
 - Company
 - Apple
-- iPhone
+- I Phone
 - Mac
 - Privacy
 - On-Device AI

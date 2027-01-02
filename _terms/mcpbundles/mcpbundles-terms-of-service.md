@@ -88,7 +88,7 @@ synthetic: false
 tags:
 - Company
 - Directory
-- ManagedCloudPlatforms
+- Managed Cloud Platforms
 - Tools
 - Integration
 ---

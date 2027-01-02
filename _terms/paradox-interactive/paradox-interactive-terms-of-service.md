@@ -55,7 +55,7 @@ synthetic: false
 tags:
 - Company
 - Video Games
-- GrandStrategy
+- Grand Strategy
 - Simulation
 - Community
 ---

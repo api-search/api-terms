@@ -55,7 +55,7 @@ synthetic: false
 tags:
 - Company
 - Smart Home
-- HomeKit
+- Home Kit
 - IoT
 - Energy
 - Automation

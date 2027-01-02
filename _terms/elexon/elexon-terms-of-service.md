@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: elexon-balancing-mechanism-dynamic-api-openapi.yml
-  format: yaml
-  label: Elexon Balancing Mechanism Dynamic API
-  slug: elexon-balancing-mechanism-dynamic-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/elexon/openapi/elexon-balancing-mechanism-dynamic-api-openapi.yml
 - filename: elexon-balancing-mechanism-physical-api-openapi.yml
   format: yaml
   label: Elexon Balancing Mechanism Physical API
@@ -192,6 +186,18 @@ api_specs:
   slug: elexon-temperature-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/elexon/openapi/elexon-temperature-api-openapi.yml
+- filename: elexon-balancing-mechanism-dynamic-api-openapi.yml
+  format: yaml
+  label: Elexon Balancing Mechanism Dynamic API
+  slug: elexon-balancing-mechanism-dynamic-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elexon/openapi/elexon-balancing-mechanism-dynamic-api-openapi.yml
+- filename: elexon-saa-market-reports-api-openapi.yml
+  format: yaml
+  label: Elexon SAA Market Reports API
+  slug: elexon-saa-market-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elexon/openapi/elexon-saa-market-reports-api-openapi.yml
 claim_count: 10
 description: ''
 doc:

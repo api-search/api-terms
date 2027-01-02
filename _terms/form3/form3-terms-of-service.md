@@ -249,4 +249,6 @@ tags:
 - Cross-Border
 - Banking as a Service
 - Embedded Payments
+- Fintech
+- Cloud
 ---

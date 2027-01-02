@@ -71,7 +71,7 @@ tags:
 - Company
 - AI Assistant
 - Messaging
-- iMessage
+- I Message
 - SMS
 - Group Chat
 - Productivity

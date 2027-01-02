@@ -71,5 +71,5 @@ tags:
 - Collaboration
 - Documentation
 - MCP
-- TeamKnowledge
+- Team Knowledge
 ---

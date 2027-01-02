@@ -54,7 +54,7 @@ method: harvested
 model: claude-haiku-5-5
 name: registrum-co-uk
 provenance_date: '2026-11-10'
-provider_name: registrum-co-uk
+provider_name: Registrum
 provider_slug: registrum-co-uk
 slug: registrum-co-uk-terms-of-service
 source_date: '2026-11-10'

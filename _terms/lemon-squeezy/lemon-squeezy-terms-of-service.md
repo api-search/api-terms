@@ -301,4 +301,9 @@ tags:
 - Digital Products
 - E-Commerce
 - Product
+- Payments
+- Merchant of Record
+- Subscription
+- Tax Compliance
+- Fraud Prevention
 ---

@@ -68,7 +68,7 @@ method: harvested
 model: claude-haiku-5-5
 name: handy
 provenance_date: '2026-11-09'
-provider_name: handy
+provider_name: Handy
 provider_slug: handy
 slug: handy-terms-of-service
 source_date: '2026-11-09'

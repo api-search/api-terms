@@ -80,5 +80,5 @@ tags:
 - Autonomous Systems
 - Self-Driving Cars
 - Accenture
-- LearnVantage
+- Learn Vantage
 ---

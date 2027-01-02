@@ -71,5 +71,5 @@ tags:
 - Supply Chain
 - EPC
 - Marketplace
-- EnergyTech
+- Energy Tech
 ---

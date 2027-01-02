@@ -110,7 +110,7 @@ tags:
 - Solana
 - Token Risk
 - DeFi
-- rug-pull
+- Rug Pull
 - x402
 - A2A
 ---

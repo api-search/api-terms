@@ -111,7 +111,7 @@ tags:
 - Company
 - Headless CMS
 - Content Management
-- content-api
+- Content API
 - AI Agents
 - MCP
 - Webhook

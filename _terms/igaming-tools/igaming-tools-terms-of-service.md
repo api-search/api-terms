@@ -146,7 +146,7 @@ tags:
 - REST API
 - OpenAPI
 - MCP Server
-- Llms.txt
+- llms.txt
 - LLM Tooling
 - slot RTP
 - paytable data

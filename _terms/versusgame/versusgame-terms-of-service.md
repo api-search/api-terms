@@ -265,7 +265,7 @@ synthetic: false
 tags:
 - Company
 - Gaming
-- prediction-games
+- Prediction Games
 - Audience Engagement
 - Gamification
 - Media and Entertainment

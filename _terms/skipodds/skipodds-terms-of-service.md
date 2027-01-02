@@ -84,7 +84,7 @@ tags:
 - Odds
 - Probabilities
 - Betting Data
-- de-vig
+- DE Vig
 - Sports Data
 - Real-Time
 - Webhook

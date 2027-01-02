@@ -72,7 +72,7 @@ tags:
 - Leisure
 - Experience
 - Tours
-- Watersports
+- Water Sports
 - Payments
 - Software-as-a-Service
 ---

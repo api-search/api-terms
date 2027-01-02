@@ -80,4 +80,9 @@ tags:
 - Retail Execution
 - Merchandising
 - Software-as-a-Service
+- Retail Management
+- In-store Analytics
+- Shelf Execution
+- Pricing Compliance
+- Field Team Productivity
 ---

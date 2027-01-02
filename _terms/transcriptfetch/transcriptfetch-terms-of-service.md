@@ -83,7 +83,7 @@ tags:
 - Instagram
 - Podcasts
 - MCP
-- Llms.txt
+- llms.txt
 - OpenAPI
 - Transcription
 - Video

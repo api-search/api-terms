@@ -70,7 +70,8 @@ summary_line: 6 quoted statements, read from Ask Your Audience's own page on 202
 synthetic: false
 tags:
 - Artificial Intelligence
-- AudienceResearch
-- MarketTesting
+- Audience Research
+- Market Testing
+- No Sign Up
 - Digital Twin
 ---

@@ -72,7 +72,7 @@ summary_line: 12 quoted statements, read from Amalgament's own page on 2026-11-0
 synthetic: false
 tags:
 - Company
-- TechnicalTeam
+- Technical Team
 - Automation
 - Small Business
 - Artificial Intelligence

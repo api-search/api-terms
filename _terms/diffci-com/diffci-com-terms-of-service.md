@@ -39,7 +39,7 @@ method: harvested
 model: claude-haiku-5-5
 name: diffci-com
 provenance_date: '2026-11-09'
-provider_name: diffci-com
+provider_name: DiffCI
 provider_slug: diffci-com
 slug: diffci-com-terms-of-service
 source_date: '2026-11-09'

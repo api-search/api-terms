@@ -68,7 +68,7 @@ synthetic: false
 tags:
 - Company
 - E-Signature
-- eSealing
+- E Sealing
 - eID
 - Digital Identity
 ---

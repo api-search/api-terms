@@ -152,7 +152,7 @@ stated_fields:
 summary_line: 12 quoted statements, read from ZenLedger's own page on 2026-11-10.
 synthetic: false
 tags:
-- crypto-tax
+- Crypto Tax
 - Digital Assets
 - Tax Compliance
 - Blockchain Analytics

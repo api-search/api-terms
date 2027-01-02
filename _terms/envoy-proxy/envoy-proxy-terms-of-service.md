@@ -108,6 +108,12 @@ api_specs:
   slug: envoy-proxy-statistics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/envoy-proxy/openapi/envoy-proxy-statistics-api-openapi.yml
+- filename: envoy-proxy-chat-completions-api-openapi.yml
+  format: yaml
+  label: Envoy Proxy Chat Completions API
+  slug: envoy-proxy-chat-completions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/envoy-proxy/openapi/envoy-proxy-chat-completions-api-openapi.yml
 claim_count: 5
 description: ''
 doc:
@@ -169,4 +175,8 @@ synthetic: false
 tags:
 - Gateways
 - Proxies
+- Cloud-Native
+- Load Balancing
+- Proxy
+- Service Mesh
 ---

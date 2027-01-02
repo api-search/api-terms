@@ -126,7 +126,7 @@ tags:
 - Reviews
 - Google Business Profile
 - Analytics
-- citation-management
+- Citation Management
 - Local Marketing
 - Social publishing
 - MCP

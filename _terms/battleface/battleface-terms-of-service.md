@@ -69,6 +69,6 @@ tags:
 - Travel
 - Insurance
 - Adventure
-- DigitalClaims
+- Digital Claims
 - Global
 ---

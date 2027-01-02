@@ -67,6 +67,6 @@ tags:
 - Oil and Gas
 - Oilfield Services
 - Software
-- Data-Platforms
+- Data Platforms
 - OSDU
 ---

@@ -92,8 +92,8 @@ summary_line: 8 quoted statements, read from Playable's own page on 2026-11-10.
 synthetic: false
 tags:
 - Company
-- marketing-gamification
-- interactive-marketing
+- Marketing Gamification
+- Interactive Marketing
 - Campaign Management
 - Zero-Party Data
 - Lead Generation

@@ -65,5 +65,5 @@ tags:
 - Estimates
 - Reviews
 - Trade
-- SmallApps
+- Small Apps
 ---

@@ -63,7 +63,7 @@ summary_line: 6 quoted statements, read from INSPIRE HEP's own page on 2026-11-0
 synthetic: false
 tags:
 - Company
-- HighEnergyPhysics
+- High Energy Physics
 - Research
 - Data
 - Open Science

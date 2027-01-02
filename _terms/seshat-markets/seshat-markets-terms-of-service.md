@@ -146,6 +146,6 @@ tags:
 - MCP
 - A2A
 - x402
-- Llms.txt
+- llms.txt
 - Agent Skills
 ---

@@ -70,6 +70,6 @@ tags:
 - Legal Tech
 - Artificial Intelligence
 - Document Automation
-- CitationChecking
+- Citation Checking
 - Microsoft Word
 ---

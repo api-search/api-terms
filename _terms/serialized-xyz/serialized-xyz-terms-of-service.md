@@ -74,6 +74,6 @@ tags:
 - Company
 - Onchain
 - Market Data
-- TokenSecurity
+- Token Security
 - Data
 ---

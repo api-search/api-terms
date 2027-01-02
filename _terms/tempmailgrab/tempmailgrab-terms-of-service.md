@@ -95,7 +95,7 @@ summary_line: 7 quoted statements, read from TempMailGrab API's own page on 2026
 synthetic: false
 tags:
 - Email
-- temporary-email
+- Temporary Email
 - Disposable Email
 - OTP
 - Webhook

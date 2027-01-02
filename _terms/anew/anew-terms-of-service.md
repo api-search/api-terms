@@ -87,7 +87,7 @@ tags:
 - MCP
 - A2A
 - AI / Agent Tooling
-- Llms.txt
+- llms.txt
 - Agents.txt
 - Agent Skills
 - WebMCP
@@ -96,5 +96,5 @@ tags:
 - Immutable
 - No Auth
 - Static Sites
-- url-encoding
+- Url Encoding
 ---

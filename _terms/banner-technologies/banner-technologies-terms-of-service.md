@@ -71,7 +71,7 @@ synthetic: false
 tags:
 - Company
 - Real Estate
-- CapEx
+- Cap EX
 - Software-as-a-Service
 - Property Management
 ---

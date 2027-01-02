@@ -77,7 +77,7 @@ synthetic: false
 tags:
 - Text-to-Speech
 - Speech Synthesis
-- AI-voice
+- AI Voice
 - Audio
 - Media
 - Accessibility
